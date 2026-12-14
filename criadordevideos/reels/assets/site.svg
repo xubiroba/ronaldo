@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="8410" viewBox="0 0 1920 8410">
+  <defs>
+    <pattern id="grid" width="120" height="120" patternUnits="userSpaceOnUse">
+      <path d="M0 120V0H120" fill="none" stroke="#c4b79a" stroke-opacity=".16"/>
+    </pattern>
+  </defs>
+  <rect width="1920" height="8410" fill="#10100f"/>
+  <rect width="1920" height="8410" fill="url(#grid)"/>
+  <g fill="#f2ede4" font-family="Georgia,serif">
+    <g transform="translate(450 300)">
+      <path d="M0 185H1020" stroke="#c4b79a"/>
+      <text y="130" font-family="Arial,sans-serif" font-size="34" letter-spacing="7">A PRAÇA</text>
+      <circle cx="968" cy="112" r="42" fill="none" stroke="#c4b79a"/>
+      <path d="M950 130l36-36m-36 0h36v36" fill="none" stroke="#c4b79a" stroke-width="4"/>
+      <text y="397" font-size="145">Seu negócio</text>
+      <text y="550" font-size="145" fill="#c4b79a" font-style="italic">no mapa.</text>
+      <rect y="667" width="1010" height="150" rx="75" fill="#24241f"/>
+      <text x="505" y="758" text-anchor="middle" font-family="Arial,sans-serif" font-size="44" fill="#f2ede4">Mais perto de quem procura você.</text>
+    </g>
+    <g transform="translate(450 2050)">
+      <path d="M0 185H1020" stroke="#c4b79a"/>
+      <text y="130" font-family="Arial,sans-serif" font-size="34" letter-spacing="7">01   /   PRESENÇA</text>
+      <circle cx="968" cy="112" r="42" fill="none" stroke="#c4b79a"/>
+      <path d="M950 130l36-36m-36 0h36v36" fill="none" stroke="#c4b79a" stroke-width="4"/>
+      <text y="397" font-size="145">Site que</text>
+      <text y="550" font-size="145" fill="#c4b79a" font-style="italic">converte.</text>
+      <rect y="667" width="1010" height="150" rx="75" fill="#24241f"/>
+      <text x="505" y="758" text-anchor="middle" font-family="Arial,sans-serif" font-size="44" fill="#f2ede4">Um caminho direto até a conversa.</text>
+    </g>
+    <g transform="translate(450 3380)">
+      <path d="M0 185H1020" stroke="#c4b79a"/>
+      <text y="130" font-family="Arial,sans-serif" font-size="34" letter-spacing="7">02   /   MÉTODO</text>
+      <circle cx="968" cy="112" r="42" fill="none" stroke="#c4b79a"/>
+      <path d="M950 130l36-36m-36 0h36v36" fill="none" stroke="#c4b79a" stroke-width="4"/>
+      <text y="397" font-size="145">Ouvir. Planejar.</text>
+      <text y="550" font-size="145" fill="#c4b79a" font-style="italic">Aparecer.</text>
+      <rect y="667" width="1010" height="150" rx="75" fill="#24241f"/>
+      <text x="505" y="758" text-anchor="middle" font-family="Arial,sans-serif" font-size="44" fill="#f2ede4">Da primeira busca ao primeiro contato.</text>
+    </g>
+    <g transform="translate(450 4620)">
+      <path d="M0 185H1020" stroke="#c4b79a"/>
+      <text y="130" font-family="Arial,sans-serif" font-size="34" letter-spacing="7">03   /   BAIRRO</text>
+      <circle cx="968" cy="112" r="42" fill="none" stroke="#c4b79a"/>
+      <path d="M950 130l36-36m-36 0h36v36" fill="none" stroke="#c4b79a" stroke-width="4"/>
+      <text y="397" font-size="145">Quem move</text>
+      <text y="550" font-size="145" fill="#c4b79a" font-style="italic">a cidade.</text>
+      <rect y="667" width="1010" height="150" rx="75" fill="#24241f"/>
+      <text x="505" y="758" text-anchor="middle" font-family="Arial,sans-serif" font-size="44" fill="#f2ede4">Lojas, clínicas e serviços locais.</text>
+    </g>
+    <g transform="translate(450 7180)">
+      <path d="M0 185H1020" stroke="#c4b79a"/>
+      <text y="130" font-family="Arial,sans-serif" font-size="34" letter-spacing="7">04   /   CONTATO</text>
+      <circle cx="968" cy="112" r="42" fill="none" stroke="#c4b79a"/>
+      <path d="M950 130l36-36m-36 0h36v36" fill="none" stroke="#c4b79a" stroke-width="4"/>
+      <text y="397" font-size="145">Vamos</text>
+      <text y="550" font-size="145" fill="#c4b79a" font-style="italic">conversar?</text>
+      <rect y="667" width="1010" height="150" rx="75" fill="#f2ede4"/>
+      <text x="505" y="758" text-anchor="middle" font-family="Arial,sans-serif" font-size="44" fill="#080808">Falar no WhatsApp</text>
+    </g>
+  </g>
+</svg>

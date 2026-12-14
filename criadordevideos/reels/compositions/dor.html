@@ -1,0 +1,105 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Playfair Display", serif;
+      color: #f2ede4;
+      overflow: hidden;
+    }
+    .dr-eyebrow {
+      position: absolute;
+      left: 96px;
+      top: 500px;
+      font-family: "Inter", sans-serif;
+      font-size: 28px;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: #c4b79a;
+    }
+    .dr-num {
+      position: absolute;
+      left: 560px;
+      top: 200px;
+      font-size: 380px;
+      line-height: 1;
+      color: rgba(242, 237, 228, 0.07);
+      letter-spacing: -0.02em;
+    }
+    .dr-line {
+      position: absolute;
+      left: 96px;
+      top: 640px;
+      font-size: 96px;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      opacity: 0;
+    }
+    .dr-big {
+      font-size: 124px;
+      top: 620px;
+    }
+    .w {
+      display: inline-block;
+    }
+    .it {
+      font-style: italic;
+      color: #c4b79a;
+    }
+    #dr-dip {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      opacity: 0;
+    }
+  </style>
+  <div id="root" data-composition-id="dor" data-width="1080" data-height="1920">
+    <div id="dr-n1" class="dr-num">01</div>
+    <div id="dr-n2" class="dr-num">02</div>
+    <div id="dr-n3" class="dr-num">03</div>
+    <div id="dr-eyebrow" class="dr-eyebrow">O problema</div>
+    <div id="dr-1" class="dr-line">Te procuram<br />e não te <span class="it">acham.</span></div>
+    <div id="dr-2" class="dr-line">Te chamam,<br />você não <span class="it">responde.</span></div>
+    <div id="dr-3" class="dr-line">Querem comprar,<br />não sabem <span class="it">como.</span></div>
+    <div id="dr-4" class="dr-line dr-big">
+      <span class="w dr-4w">Cliente</span> <span class="w dr-4w">sumiu.</span><br /><span
+        class="w dr-4w">Venda</span> <span class="w dr-4w it">perdida.</span>
+    </div>
+    <div id="dr-dip"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const IN = { y: 0, opacity: 1, filter: "blur(0px)" };
+
+    // Chega de baixo, continuando o whip da cena anterior.
+    tl.fromTo("#dr-1", { y: 180, opacity: 0, filter: "blur(14px)" }, { ...IN, duration: 0.4, ease: "expo.out" }, 0);
+    tl.fromTo("#dr-eyebrow", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out" }, 0.08);
+    tl.fromTo("#dr-n1", { y: 160, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "expo.out" }, 0.05);
+    tl.set(["#dr-n2", "#dr-n3"], { opacity: 0 }, 0);
+
+    // Troca no mesmo palco, como um rolo vertical.
+    function swap(t, outLine, inLine, outNum, inNum) {
+      tl.fromTo(outLine, IN, { y: -140, opacity: 0, filter: "blur(10px)", duration: 0.2, ease: "power3.in", immediateRender: false }, t);
+      tl.fromTo(inLine, { y: 140, opacity: 0, filter: "blur(10px)" }, { ...IN, duration: 0.35, ease: "expo.out", immediateRender: false }, t + 0.1);
+      tl.fromTo(outNum, { y: 0, opacity: 1 }, { y: -160, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, t);
+      if (inNum) {
+        tl.fromTo(inNum, { y: 160, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "expo.out", immediateRender: false }, t + 0.1);
+      }
+    }
+    swap(1.6, "#dr-1", "#dr-2", "#dr-n1", "#dr-n2");
+    swap(3.2, "#dr-2", "#dr-3", "#dr-n2", "#dr-n3");
+
+    // A consequência: sem movimento, só a tinta acendendo palavra por palavra.
+    tl.fromTo("#dr-3", IN, { y: -140, opacity: 0, filter: "blur(10px)", duration: 0.2, ease: "power3.in", immediateRender: false }, 4.8);
+    tl.fromTo("#dr-n3", { y: 0, opacity: 1 }, { y: -160, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, 4.8);
+    tl.fromTo("#dr-eyebrow", { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "power2.in", immediateRender: false }, 4.8);
+    tl.set("#dr-4", { opacity: 1 }, 4.95);
+    tl.fromTo(".dr-4w:not(.it)", { color: "#2a2826" }, { color: "#f2ede4", duration: 0.12, ease: "none", stagger: 0.09 }, 4.95);
+    tl.fromTo(".dr-4w.it", { color: "#2a2826" }, { color: "#c4b79a", duration: 0.12, ease: "none" }, 5.22);
+
+    // Dip cut: escurece 3 frames antes do corte.
+    tl.fromTo("#dr-dip", { opacity: 0 }, { opacity: 0.45, duration: 0.1, ease: "none", immediateRender: false }, 6.4);
+
+    window.__timelines["dor"] = tl;
+  </script>
+</template>

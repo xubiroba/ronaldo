@@ -1,0 +1,85 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Playfair Display", serif;
+      color: #f2ede4;
+    }
+    .hk-eyebrow {
+      position: absolute;
+      left: 96px;
+      top: 360px;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-family: "Inter", sans-serif;
+      font-size: 28px;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: #c4b79a;
+    }
+    .hk-rule {
+      display: block;
+      width: 72px;
+      height: 2px;
+      background: #c4b79a;
+    }
+    .hk-a {
+      position: absolute;
+      left: 96px;
+      top: 520px;
+      font-size: 150px;
+      line-height: 1.04;
+      letter-spacing: -0.02em;
+    }
+    .hk-b {
+      position: absolute;
+      left: 96px;
+      top: 560px;
+      font-size: 170px;
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+    }
+    .w {
+      display: inline-block;
+    }
+    .it {
+      font-style: italic;
+      color: #c4b79a;
+    }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div id="hk-eyebrow" class="hk-eyebrow">
+      <span id="hk-rule" class="hk-rule"></span><span>Agência para negócios locais</span>
+    </div>
+    <div id="hk-a" class="hk-a">
+      <span class="w hk-aw">Seu</span> <span class="w hk-aw">cliente</span><br /><span
+        id="hk-a3" class="w hk-aw">está</span><br /><span id="hk-a4" class="w hk-aw">procurando.</span>
+    </div>
+    <div id="hk-b" class="hk-b">
+      <span class="w hk-bw">Você</span> <span class="w hk-bw">vai</span><br /><span
+        class="w hk-bw it">aparecer?</span>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // Frame 0 já mostra "Seu cliente": o resto chega palavra por palavra.
+    tl.fromTo("#hk-rule", { scaleX: 0, transformOrigin: "0% 50%" }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, 0);
+    tl.fromTo(["#hk-a3", "#hk-a4"], { opacity: 0, filter: "blur(8px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.15, ease: "power4.out", stagger: 0.12 }, 0.18);
+
+    // Troca para a pergunta: sai palavra por palavra, entra a linha nova.
+    tl.fromTo(".hk-aw", { opacity: 1, filter: "blur(0px)" },
+      { opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power2.in", stagger: 0.04, immediateRender: false }, 1.55);
+    tl.fromTo(".hk-bw", { opacity: 0, filter: "blur(10px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power4.out", stagger: 0.09 }, 1.78);
+
+    // Whip para cima, no mesmo sentido em que a próxima cena chega.
+    tl.fromTo(["#hk-b", "#hk-eyebrow"], { y: 0, opacity: 1, filter: "blur(0px)" },
+      { y: -240, opacity: 0, filter: "blur(14px)", duration: 0.18, ease: "power3.in", immediateRender: false }, 3.12);
+
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

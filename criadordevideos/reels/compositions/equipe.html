@@ -1,0 +1,112 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Playfair Display", serif;
+      color: #080808;
+      overflow: hidden;
+    }
+    #fd-bg {
+      position: absolute;
+      inset: 0;
+      background: #f2ede4;
+    }
+    #fd-photo {
+      position: absolute;
+      left: 96px;
+      top: 250px;
+      width: 380px;
+      height: 380px;
+      border-radius: 50%;
+      overflow: hidden;
+    }
+    #fd-img {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 380px;
+      height: 380px;
+      object-fit: cover;
+      object-position: 50% 35%;
+    }
+    #fd-name {
+      position: absolute;
+      left: 96px;
+      top: 680px;
+      font-size: 68px;
+      line-height: 1.1;
+      letter-spacing: -0.01em;
+    }
+    .ch {
+      display: inline-block;
+      white-space: pre;
+    }
+    #fd-role {
+      position: absolute;
+      left: 96px;
+      top: 778px;
+      font-family: "Inter", sans-serif;
+      font-size: 28px;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: #6b6457;
+    }
+    #fd-line {
+      position: absolute;
+      left: 96px;
+      top: 920px;
+      font-size: 100px;
+      line-height: 1.06;
+      letter-spacing: -0.02em;
+    }
+    .w {
+      display: inline-block;
+    }
+    .it {
+      font-style: italic;
+      color: #7a6a48;
+    }
+    #fd-iris {
+      position: absolute;
+      inset: 0;
+      background: #080808;
+    }
+  </style>
+  <div id="root" data-composition-id="equipe" data-width="1080" data-height="1920">
+    <div id="fd-bg"></div>
+    <div id="fd-photo">
+      <img id="fd-img" src="assets/marca.svg" alt="A Praça" />
+    </div>
+    <div id="fd-name"><span class="ch">N</span><span class="ch">o</span><span class="ch">s</span><span class="ch">s</span><span class="ch">a</span><span class="ch"> </span><span class="ch">e</span><span class="ch">q</span><span class="ch">u</span><span class="ch">i</span><span class="ch">p</span><span class="ch">e</span></div>
+    <div id="fd-role">A Praça · Digital</div>
+    <div id="fd-line">
+      <span class="w fd-w">Quem</span> <span class="w fd-w">cuida</span> <span class="w fd-w">do</span><br /><span
+        class="w fd-w">seu</span> <span class="w fd-w">negócio</span> <span class="w fd-w">é</span><br /><span
+        class="w fd-w it">a equipe.</span>
+    </div>
+    <div id="fd-iris"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // A marca abre em íris dentro do creme que veio do botão.
+    tl.fromTo("#fd-photo", { clipPath: "circle(0% at 50% 50%)" },
+      { clipPath: "circle(50% at 50% 50%)", duration: 0.5, ease: "expo.out" }, 0.05);
+    tl.fromTo("#fd-img", { scale: 1.18 }, { scale: 1, duration: 0.7, ease: "expo.out" }, 0.05);
+
+    // Nome letra a letra, cargo em wipe, frase palavra por palavra.
+    tl.fromTo("#fd-name .ch", { opacity: 0.15, filter: "blur(4px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.14, ease: "power2.out", stagger: 0.025 }, 0.3);
+    tl.fromTo("#fd-role", { clipPath: "inset(0% 100% 0% 0%)" },
+      { clipPath: "inset(0% 0% 0% 0%)", duration: 0.45, ease: "power2.inOut" }, 0.55);
+    tl.fromTo(".fd-w", { opacity: 0, filter: "blur(8px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.14, ease: "power4.out", stagger: 0.07 }, 0.85);
+
+    // Íris escura saindo do centro da marca (276, 440).
+    tl.fromTo("#fd-iris", { clipPath: "circle(0px at 286px 440px)" },
+      { clipPath: "circle(2200px at 286px 440px)", duration: 0.4, ease: "power3.in" }, 3.2);
+
+    window.__timelines["equipe"] = tl;
+  </script>
+</template>

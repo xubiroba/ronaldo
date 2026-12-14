@@ -1,0 +1,146 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Playfair Display", serif;
+      color: #f2ede4;
+      overflow: hidden;
+    }
+    #fn-mark {
+      position: absolute;
+      left: 0;
+      top: 470px;
+      width: 1080px;
+      text-align: center;
+      font-size: 132px;
+      line-height: 1;
+      letter-spacing: 0.16em;
+      padding-left: 0.16em;
+    }
+    .ch {
+      display: inline-block;
+      white-space: pre;
+    }
+    #fn-sub {
+      position: absolute;
+      left: 0;
+      top: 640px;
+      width: 1080px;
+      text-align: center;
+      font-family: "Inter", sans-serif;
+      font-size: 30px;
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+      color: #c4b79a;
+    }
+    #fn-line {
+      position: absolute;
+      left: 0;
+      top: 820px;
+      width: 1080px;
+      text-align: center;
+      font-size: 76px;
+      line-height: 1.1;
+      letter-spacing: -0.01em;
+    }
+    .w {
+      display: inline-block;
+    }
+    .it {
+      font-style: italic;
+      color: #c4b79a;
+    }
+    #fn-btn {
+      position: absolute;
+      left: 220px;
+      top: 1070px;
+      width: 640px;
+      height: 128px;
+      background: #f2ede4;
+      border-radius: 4px;
+    }
+    #fn-btn-label {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 640px;
+      height: 128px;
+      font-family: "Inter", sans-serif;
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 128px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      text-align: center;
+      color: #080808;
+    }
+    #fn-bio {
+      position: absolute;
+      left: 0;
+      top: 1240px;
+      width: 1080px;
+      text-align: center;
+      font-family: "Inter", sans-serif;
+      font-size: 34px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: #c4b79a;
+    }
+    #fn-cursor {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 48px;
+      height: 72px;
+      opacity: 0;
+    }
+  </style>
+  <div id="root" data-composition-id="final" data-width="1080" data-height="1920">
+    <div id="fn-mark"><span class="ch">A</span><span class="ch"> </span><span class="ch">P</span><span class="ch">R</span><span class="ch">A</span><span class="ch">Ç</span><span class="ch">A</span></div>
+    <div id="fn-sub">Negócios locais · Digital</div>
+    <div id="fn-line">
+      <span class="w fn-w">Em</span> <span class="w fn-w">20</span> <span class="w fn-w">minutos</span> <span
+        class="w fn-w">você</span> <span class="w fn-w">sabe</span><br /><span class="w fn-w">o</span> <span
+        class="w fn-w">que</span> <span class="w fn-w">está</span> <span class="w fn-w it">perdendo.</span>
+    </div>
+    <div id="fn-btn">
+      <div id="fn-btn-label">Diagnóstico gratuito</div>
+    </div>
+    <div id="fn-bio">Link na bio</div>
+    <svg id="fn-cursor" viewBox="0 0 44 66" xmlns="http://www.w3.org/2000/svg">
+      <path d="M2 2 L2 54 L15 42 L24 63 L33 59 L24 38 L41 38 Z" fill="#f2ede4" stroke="#080808"
+        stroke-width="3" stroke-linejoin="round" />
+    </svg>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // A marca chega da direita, letra a letra, continuando o whip.
+    tl.fromTo("#fn-mark .ch", { x: 160, opacity: 0, filter: "blur(12px)" },
+      { x: 0, opacity: 1, filter: "blur(0px)", duration: 0.45, ease: "expo.out", stagger: 0.035 }, 0.0);
+    tl.fromTo("#fn-sub", { clipPath: "inset(0% 50% 0% 50%)" },
+      { clipPath: "inset(0% 0% 0% 0%)", duration: 0.5, ease: "power2.inOut" }, 0.72);
+
+    // Frase, depois o botão que nasce como pílula estreita.
+    tl.fromTo(".fn-w", { opacity: 0, filter: "blur(8px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.14, ease: "power4.out", stagger: 0.07 }, 1.2);
+    tl.fromTo("#fn-btn", { scaleX: 0.12, scaleY: 0.5, borderRadius: 64, opacity: 0, transformOrigin: "50% 50%" },
+      { scaleX: 1, scaleY: 1, borderRadius: 4, opacity: 1, transformOrigin: "50% 50%", duration: 0.32, ease: "power3.out" }, 1.95);
+    tl.fromTo("#fn-btn-label", { opacity: 0, filter: "blur(6px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.15, ease: "power4.out" }, 2.15);
+
+    // O cursor clica no botão e o clique revela "Link na bio".
+    tl.fromTo("#fn-cursor", { x: 1100, y: 1700, opacity: 0 },
+      { x: 560, y: 1150, opacity: 1, duration: 0.5, ease: "power3.out" }, 2.4);
+    tl.fromTo("#fn-cursor", { scale: 1, transformOrigin: "0% 0%" },
+      { scale: 0.82, transformOrigin: "0% 0%", duration: 0.06, ease: "power2.in", yoyo: true, repeat: 1, immediateRender: false }, 2.92);
+    tl.fromTo("#fn-btn", { scale: 1, transformOrigin: "50% 50%" },
+      { scale: 0.96, transformOrigin: "50% 50%", duration: 0.07, ease: "power2.in", yoyo: true, repeat: 1, immediateRender: false }, 2.93);
+    tl.fromTo("#fn-bio", { opacity: 0, y: 24, filter: "blur(8px)" },
+      { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 2.98);
+    tl.fromTo("#fn-cursor", { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "power2.in", immediateRender: false }, 3.4);
+
+    window.__timelines["final"] = tl;
+  </script>
+</template>

@@ -1,0 +1,96 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Playfair Display", serif;
+      color: #f2ede4;
+      overflow: hidden;
+    }
+    #rk-stage {
+      position: absolute;
+      inset: 0;
+    }
+    #rk-a {
+      position: absolute;
+      left: 96px;
+      top: 330px;
+      font-size: 150px;
+      line-height: 1.04;
+      letter-spacing: -0.02em;
+    }
+    .w {
+      display: inline-block;
+    }
+    .it {
+      font-style: italic;
+      color: #c4b79a;
+    }
+    #rk-sem {
+      position: absolute;
+      left: 96px;
+      top: 820px;
+      font-size: 130px;
+      line-height: 150px;
+      letter-spacing: -0.02em;
+    }
+    #rk-roll {
+      position: absolute;
+      left: 96px;
+      top: 980px;
+      width: 940px;
+      height: 170px;
+      overflow: hidden;
+    }
+    #rk-list {
+      position: absolute;
+      left: 0;
+      top: 0;
+    }
+    .rk-item {
+      display: block;
+      height: 170px;
+      font-size: 130px;
+      line-height: 170px;
+      letter-spacing: -0.02em;
+      font-style: italic;
+      color: #c4b79a;
+      white-space: nowrap;
+    }
+  </style>
+  <div id="root" data-composition-id="risco" data-width="1080" data-height="1920">
+    <div id="rk-stage">
+      <div id="rk-a">
+        <span class="w rk-aw">Você</span> <span class="w rk-aw">arrisca</span><br /><span
+          class="w rk-aw it">zero.</span>
+      </div>
+      <div id="rk-sem">Sem</div>
+      <div id="rk-roll" data-layout-allow-overflow>
+        <div id="rk-list">
+          <span class="rk-item">custo.</span>
+          <span class="rk-item">fidelidade.</span>
+          <span class="rk-item">intermediário.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // Chega no lugar onde a íris abriu: cinza para tinta, sem posição mudando.
+    tl.fromTo(".rk-aw:not(.it)", { color: "#2a2826" }, { color: "#f2ede4", duration: 0.12, ease: "none", stagger: 0.1 }, 0.05);
+    tl.fromTo(".rk-aw.it", { color: "#2a2826" }, { color: "#c4b79a", duration: 0.12, ease: "none" }, 0.25);
+
+    // "Sem" + rolo de caça-níquel.
+    tl.fromTo("#rk-sem", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power4.out" }, 0.85);
+    tl.fromTo("#rk-list", { y: 170, filter: "blur(0px)" }, { y: 0, duration: 0.32, ease: "back.out(1.4)" }, 0.92);
+    tl.fromTo("#rk-list", { y: 0 }, { y: -170, duration: 0.24, ease: "back.out(1.4)", immediateRender: false }, 1.72);
+    tl.fromTo("#rk-list", { y: -170 }, { y: -340, duration: 0.24, ease: "back.out(1.4)", immediateRender: false }, 2.52);
+
+    // Whip para a esquerda; a marca chega da direita na próxima cena.
+    tl.fromTo("#rk-stage", { x: 0, opacity: 1, filter: "blur(0px)" },
+      { x: -300, opacity: 0, filter: "blur(16px)", duration: 0.2, ease: "power3.in", immediateRender: false }, 3.6);
+
+    window.__timelines["risco"] = tl;
+  </script>
+</template>

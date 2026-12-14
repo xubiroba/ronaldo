@@ -1,0 +1,210 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Playfair Display", serif;
+      color: #f2ede4;
+      overflow: hidden;
+    }
+    .w {
+      display: inline-block;
+    }
+    .it {
+      font-style: italic;
+      color: #c4b79a;
+    }
+    #st-title {
+      position: absolute;
+      left: 96px;
+      top: 640px;
+      font-size: 150px;
+      line-height: 1.04;
+      letter-spacing: -0.02em;
+    }
+    .st-cap {
+      position: absolute;
+      left: 96px;
+      top: 200px;
+      font-size: 82px;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      opacity: 0;
+    }
+    #st-win {
+      position: absolute;
+      left: 40px;
+      top: 440px;
+      width: 1000px;
+      height: 880px;
+      border-radius: 22px;
+      border: 1px solid rgba(242, 237, 228, 0.16);
+      background: #0e0e0e;
+      overflow: hidden;
+      box-shadow: 0 40px 80px rgba(0, 0, 0, 0.5);
+    }
+    .st-bar {
+      position: absolute;
+      left: 0;
+      top: 0;
+      right: 0;
+      height: 56px;
+      background: #141414;
+      border-bottom: 1px solid rgba(242, 237, 228, 0.08);
+    }
+    .st-dot {
+      position: absolute;
+      top: 21px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: rgba(242, 237, 228, 0.18);
+    }
+    .st-url {
+      position: absolute;
+      left: 250px;
+      top: 10px;
+      width: 500px;
+      height: 36px;
+      border-radius: 10px;
+      background: rgba(242, 237, 228, 0.06);
+      font-family: "Inter", sans-serif;
+      font-size: 22px;
+      line-height: 36px;
+      text-align: center;
+      color: rgba(242, 237, 228, 0.6);
+    }
+    #st-vp {
+      position: absolute;
+      left: 0;
+      top: 56px;
+      right: 0;
+      bottom: 0;
+      overflow: hidden;
+    }
+    #st-cam {
+      position: absolute;
+      inset: 0;
+    }
+    #st-page {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1000px;
+      height: 6895px;
+    }
+    #st-shot {
+      position: absolute;
+      left: -287px;
+      top: 0;
+      width: 1574px;
+      height: 6895px;
+    }
+    #st-cursor {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 48px;
+      height: 72px;
+      opacity: 0;
+    }
+    #st-flood {
+      position: absolute;
+      inset: 0;
+      background: #f2ede4;
+      opacity: 0;
+    }
+  </style>
+  <div id="root" data-composition-id="site" data-width="1080" data-height="1920">
+    <div id="st-title">
+      <span class="w st-tw">Começa</span><br /><span class="w st-tw">no</span>
+      <span class="w st-tw it">site.</span>
+    </div>
+    <div id="st-cap-b" class="st-cap">Feito pra virar<br /><span class="it">contato.</span></div>
+    <div id="st-cap-c" class="st-cap">Do diagnóstico ao<br />cliente <span class="it">na porta.</span></div>
+    <div id="st-cap-d" class="st-cap">Pra quem depende<br />da <span class="it">cidade.</span></div>
+    <div id="st-cap-e" class="st-cap">Resposta<br />em até <span class="it">2h.</span></div>
+
+    <div id="st-win" data-layout-allow-overflow>
+      <div class="st-bar">
+        <span class="st-dot" style="left: 24px"></span>
+        <span class="st-dot" style="left: 48px"></span>
+        <span class="st-dot" style="left: 72px"></span>
+        <div class="st-url" data-layout-ignore>praca.example</div>
+      </div>
+      <div id="st-vp">
+        <div id="st-cam">
+          <div id="st-page">
+            <img id="st-shot" src="assets/site.svg" alt="Site da Praça" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <svg id="st-cursor" viewBox="0 0 44 66" xmlns="http://www.w3.org/2000/svg">
+      <path d="M2 2 L2 54 L15 42 L24 63 L33 59 L24 38 L41 38 Z" fill="#f2ede4" stroke="#080808"
+        stroke-width="3" stroke-linejoin="round" />
+    </svg>
+    <div id="st-flood"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const S = 0.82; // escala do print do site dentro da janela
+    const stop = (pageY) => -Math.round(pageY * S);
+    const Y = { a: stop(300), b: stop(2050), c: stop(3380), d: stop(4620), e: stop(7180) };
+
+    // "Começa no site." palavra por palavra.
+    tl.fromTo(".st-tw", { opacity: 0, filter: "blur(8px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.14, ease: "power4.out", stagger: 0.08 }, 0.05);
+
+    // O título sobe e vira legenda; a janela cresce de onde ele estava.
+    tl.fromTo("#st-title", { y: 0, scale: 1, transformOrigin: "0% 0%" },
+      { y: -440, scale: 0.55, transformOrigin: "0% 0%", duration: 0.6, ease: "power2.inOut" }, 1.15);
+    tl.fromTo("#st-win",
+      { y: 320, scale: 0.18, opacity: 0, borderRadius: 90, transformOrigin: "50% 50%" },
+      { y: 0, scale: 1, opacity: 1, borderRadius: 22, transformOrigin: "50% 50%", duration: 0.65, ease: "power2.inOut" }, 1.2);
+    tl.set("#st-page", { y: Y.a }, 0);
+
+    // Legendas: a anterior sai com blur, a nova pousa enquanto o scroll chega.
+    function caption(t, outEl, inEl) {
+      tl.fromTo(outEl, { opacity: 1, filter: "blur(0px)" },
+        { opacity: 0, filter: "blur(8px)", duration: 0.15, ease: "power2.in", immediateRender: false }, t);
+      tl.fromTo(inEl, { opacity: 0, filter: "blur(8px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out", immediateRender: false }, t + 0.32);
+    }
+    function scroll(t, from, to) {
+      tl.fromTo("#st-page", { y: from }, { y: to, duration: 0.6, ease: "power2.inOut", immediateRender: false }, t);
+    }
+
+    scroll(3.4, Y.a, Y.b);
+    caption(3.4, "#st-title", "#st-cap-b");
+    // Punch-in no card "Site que converte".
+    tl.fromTo("#st-cam", { scale: 1, transformOrigin: "300px 340px" },
+      { scale: 1.3, transformOrigin: "300px 340px", duration: 0.5, ease: "power2.inOut" }, 4.1);
+
+    tl.fromTo("#st-cam", { scale: 1.3, transformOrigin: "300px 340px" },
+      { scale: 1, transformOrigin: "300px 340px", duration: 0.6, ease: "power2.inOut", immediateRender: false }, 5.15);
+    scroll(5.15, Y.b, Y.c);
+    caption(5.15, "#st-cap-b", "#st-cap-c");
+
+    scroll(6.9, Y.c, Y.d);
+    caption(6.9, "#st-cap-c", "#st-cap-d");
+
+    scroll(8.65, Y.d, Y.e);
+    caption(8.65, "#st-cap-d", "#st-cap-e");
+
+    // O cursor entra e clica em "Falar no WhatsApp" (centro em 670, 1112 no quadro).
+    tl.fromTo("#st-cursor", { x: 1180, y: 1650, opacity: 0 },
+      { x: 670, y: 1112, opacity: 1, duration: 0.55, ease: "power3.out", immediateRender: false }, 9.4);
+    tl.fromTo("#st-cursor", { scale: 1, transformOrigin: "0% 0%" },
+      { scale: 0.82, transformOrigin: "0% 0%", duration: 0.06, ease: "power2.in", yoyo: true, repeat: 1, immediateRender: false }, 9.98);
+
+    // Zoom através do botão: o creme dele vira o próximo mundo.
+    tl.fromTo(["#st-cap-e", "#st-cursor"], { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 10.08);
+    tl.fromTo("#st-win", { scale: 1, transformOrigin: "546px 672px" },
+      { scale: 55, transformOrigin: "546px 672px", duration: 0.42, ease: "power3.in", immediateRender: false }, 10.08);
+    tl.fromTo("#st-flood", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "none", immediateRender: false }, 10.36);
+
+    window.__timelines["site"] = tl;
+  </script>
+</template>

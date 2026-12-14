@@ -11,6 +11,10 @@ O acervo reúne os 8 episódios de **Histórias de Esquina** e os 7 de **Meu Pri
 
 Abra a **raiz deste repositório** como pasta de vault no Obsidian. O painel, as fichas, o calendário e os anexos ficam em Obsidian/Enredo de Esquina. Os links de mídia seguem caminhos relativos até os MP4s das séries.
 
+## Modelo de Reel em HyperFrames
+
+O [Criador de vídeos](criadordevideos/README.md) inclui seis cenas editáveis, efeitos sonoros e um exemplo de página fictícia. O diretório também contém um script opcional para o Wan2GP no Linux.
+
 ## Estúdios de vídeo e voz no Windows
 
 O projeto inclui [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) para imagem e vídeo e [VoiceStudio](https://github.com/debpalash/VoiceStudio) para locução. Os dois ficam em `ferramentas/` como submódulos Git. Para preparar um novo clone, instale Git, Node.js 22.12 ou superior com npm e uv. Na raiz, execute uma vez em PowerShell:
