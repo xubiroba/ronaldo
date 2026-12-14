@@ -17,11 +17,16 @@ O [Criador de vídeos](criadordevideos/README.md) inclui seis cenas editáveis, 
 
 ## Estúdios de vídeo e voz no Windows
 
-O projeto inclui [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) para imagem e vídeo e [VoiceStudio](https://github.com/debpalash/VoiceStudio) para locução. Os dois ficam em `ferramentas/` como submódulos Git. Para preparar um novo clone, instale Git, Node.js 22.12 ou superior com npm e uv. Na raiz, execute uma vez em PowerShell:
+O projeto inclui [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) para imagem e vídeo e [VoiceStudio](https://github.com/debpalash/VoiceStudio) para locução. Os dois ficam em `ferramentas/` como submódulos Git. O ambiente testado usa Git, Node.js 24, npm 11 e uv. Feche os estúdios e execute na raiz em PowerShell ao preparar um clone ou atualizar as dependências:
 
 ~~~powershell
 .\estudio.ps1 instalar
+.\estudio.ps1 auditar
 ~~~
+
+O instalador usa `npm ci` com as versões de `ferramentas/deps-video/` para o Open Generative AI. Ele restaura os dois manifestos originais do submódulo ao terminar. Use o comando `auditar` para comparar os registros locais do npm com as versões fixadas e consultar os alertas, incluindo dependências de desenvolvimento. Rodar `npm audit` diretamente no submódulo consulta o arquivo de versões original. Se reinstalar pelo comando do projeto externo, repita o preparo acima.
+
+Essa auditoria cobre as dependências npm do Open Generative AI. O VoiceStudio usa Bun e uv e fica fora desse relatório.
 
 Abra o aplicativo desejado em um terminal próprio:
 
