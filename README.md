@@ -11,6 +11,62 @@ O acervo reúne os 8 episódios de **Histórias de Esquina** e os 7 de **Meu Pri
 
 Abra a **raiz deste repositório** como pasta de vault no Obsidian. O painel, as fichas, o calendário e os anexos ficam em Obsidian/Enredo de Esquina. Os links de mídia seguem caminhos relativos até os MP4s das séries.
 
+## Estúdios de vídeo e voz no Windows
+
+O projeto inclui [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) para imagem e vídeo e [VoiceStudio](https://github.com/debpalash/VoiceStudio) para locução. Os dois ficam em `ferramentas/` como submódulos Git. Para preparar um novo clone, instale Git, Node.js 22.12 ou superior com npm e uv. Na raiz, execute uma vez em PowerShell:
+
+~~~powershell
+.\estudio.ps1 instalar
+~~~
+
+Abra o aplicativo desejado em um terminal próprio:
+
+~~~powershell
+.\estudio.ps1 video
+.\estudio.ps1 voz
+~~~
+
+O preparo instala o Bun e o Node do VoiceStudio em `privado/runtime/`. A primeira execução pode baixar dependências adicionais. Selecione os modelos no aplicativo conforme o hardware disponível. A geração de vídeo local com Wan2GP exige esse motor instalado separadamente. Provedores externos podem cobrar pelo uso e receber o conteúdo enviado.
+
+Salve as exportações em `privado/` e importe os arquivos no projeto de edição. Não versione chaves, gravações pessoais ou perfis de voz. Use apenas vozes autorizadas. Os estúdios funcionam de forma independente do gerador de kits.
+
+## Criar vídeos para Shorts, Reels e TikTok
+
+O gerador local combina episódios completos com cortes diretos. Há 15 opções individuais de 30 s e cinco coletâneas de 90 s. Cada kit traz um MP4 vertical compartilhado pelas três redes, uma capa, legendas SRT e três sugestões de postagem. A publicação é manual.
+
+Na raiz, use Python com Pillow e FFmpeg no PATH ou imageio-ffmpeg. Para trabalhar com os vídeos prontos, basta o preparo abaixo em PowerShell.
+
+~~~powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install Pillow imageio-ffmpeg
+python publicar.py
+python publicar.py --previa trampo
+python publicar.py trampo t05
+~~~
+
+As prévias ficam em `saidas/previas/` e os kits em `saidas/kits/`. Para refazer um kit, renomeie a pasta dele antes. O script preserva os originais e evita sobrescrever kits. As coletâneas usam Arial Bold por padrão. Passe `--fonte caminho/arquivo.ttf` para usar outra fonte.
+
+| ID | Tema | Ordem |
+| --- | --- | --- |
+| trampo | Vacilos no primeiro emprego | t05, t02, t01 |
+| misterios | Pistas na esquina | h05, h06, h03 |
+| calor | Disputa por um lugar | h07, h01, h04 |
+| trocas | Confusões de identidade | t04, h02, t07 |
+| regras | Regras inesperadas | h08, t03, t06 |
+
+Para criar outra coletânea, acrescente uma linha a [pautas.csv](pautas.csv) com ID novo, três códigos separados por espaço, duas linhas curtas de título e uma pergunta. O prefixo `h` indica Histórias de Esquina e `t` indica Meu Primeiro Trampo. Use o episódio com a ação mais clara no primeiro segundo como abertura e guarde a melhor surpresa para o fim. Confira os cortes em 30 e 60 s e assista também sem som. Alguns vídeos já têm legendas visíveis. Confira antes de ativar o SRT na rede.
+
+O gerador pressupõe os masters deste acervo com 1080 × 1920, 30 fps e exatamente 30 segundos cada. As capas individuais vêm dos JPGs existentes. As coletâneas usam recortes do segundo 6 de cada vídeo. Para novos materiais, confira o enquadramento em `TOPO` e a duração antes de montar. Rode `python -m unittest test_publicar` para conferir pautas, legendas e cálculos.
+
+### Comparar resultados em privado
+
+Execute `python metricas.py` para criar `privado/metricas.csv`. Após a mesma janela de observação em cada rede (48 horas por padrão), preencha views, média assistida em segundos e compartilhamentos. Deixe as três células vazias em pautas sem dados. Salve em UTF-8 com separador de ponto e vírgula e rode o comando novamente.
+
+O relatório agrupa por rede, janela e duração. Mostra a média assistida dividida pela duração do vídeo e os compartilhamentos por mil visualizações. Compare pautas do mesmo grupo com volumes de views semelhantes. Para o próximo vídeo, varie um elemento de cada vez, como a primeira cena ou a pergunta. Uma diferença entre redes por si só não demonstra qual abertura funcionou melhor.
+
+Guarde rascunhos pessoais e relatórios em `privado/`. Essa pasta e `saidas/` são ignoradas pelo Git. Nunca inclua credenciais ou dados de contas nas pautas públicas. Confira `git diff --cached` antes de publicar alterações.
+
 ## Preparar no Windows
 
 Ambiente verificado em Windows x64 com PowerShell 7, Node.js 26.14.0, npm 11.21.3, Python 3.13.17 e Git para Windows. Os scripts de prancha usam fontes do Windows, principalmente Arial e Georgia. O primeiro preparo usa internet para obter os pacotes e o Chrome Headless Shell do Remotion. Reserve espaço para instalar as dependências na pasta de cada episódio que for editar. O FFmpeg para os scripts Python vem de imageio-ffmpeg e os utilitários dos episódios também usam o compositor instalado pelo Remotion.

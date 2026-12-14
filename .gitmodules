@@ -1,0 +1,6 @@
+[submodule "ferramentas/Open-Generative-AI"]
+	path = ferramentas/Open-Generative-AI
+	url = https://github.com/Anil-matcha/Open-Generative-AI.git
+[submodule "ferramentas/VoiceStudio"]
+	path = ferramentas/VoiceStudio
+	url = https://github.com/debpalash/VoiceStudio.git

@@ -14,4 +14,13 @@ __pycache__/
 /auth-keyring.json
 /saidas/
 /blocky-studio/out/
+.serena/
+/privado/
+*.local.csv
+*.local.json
+*.local.ps1
+**/auth-keyring.json
+secrets.json
+credentials*.json
+cookies.txt
 
