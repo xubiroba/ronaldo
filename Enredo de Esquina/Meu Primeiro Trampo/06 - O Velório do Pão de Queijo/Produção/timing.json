@@ -1,0 +1,496 @@
+{
+  "pages": [
+    [
+      {
+        "text": "No",
+        "startMs": 740,
+        "endMs": 900
+      },
+      {
+        "text": "meu",
+        "startMs": 940,
+        "endMs": 1060
+      },
+      {
+        "text": "primeiro",
+        "startMs": 1180,
+        "endMs": 1460
+      },
+      {
+        "text": "trampo,",
+        "startMs": 1500,
+        "endMs": 2100
+      }
+    ],
+    [
+      {
+        "text": "a",
+        "startMs": 2140,
+        "endMs": 2180
+      },
+      {
+        "text": "gente",
+        "startMs": 2260,
+        "endMs": 2500
+      },
+      {
+        "text": "parou",
+        "startMs": 2580,
+        "endMs": 2820
+      },
+      {
+        "text": "por",
+        "startMs": 2900,
+        "endMs": 2980
+      }
+    ],
+    [
+      {
+        "text": "causa",
+        "startMs": 3020,
+        "endMs": 3220
+      },
+      {
+        "text": "de",
+        "startMs": 3260,
+        "endMs": 3300
+      },
+      {
+        "text": "um",
+        "startMs": 3420,
+        "endMs": 3540
+      },
+      {
+        "text": "pão",
+        "startMs": 3593,
+        "endMs": 3700
+      }
+    ],
+    [
+      {
+        "text": "de",
+        "startMs": 3780,
+        "endMs": 3940
+      },
+      {
+        "text": "queijo.",
+        "startMs": 4020,
+        "endMs": 4740
+      }
+    ],
+    [
+      {
+        "text": "Era",
+        "startMs": 6570,
+        "endMs": 6810
+      },
+      {
+        "text": "o",
+        "startMs": 6850,
+        "endMs": 6890
+      },
+      {
+        "text": "último",
+        "startMs": 6970,
+        "endMs": 7290
+      },
+      {
+        "text": "da",
+        "startMs": 7330,
+        "endMs": 7370
+      }
+    ],
+    [
+      {
+        "text": "fornada.",
+        "startMs": 7450,
+        "endMs": 8170
+      }
+    ],
+    [
+      {
+        "text": "Eu",
+        "startMs": 8330,
+        "endMs": 8410
+      },
+      {
+        "text": "tinha",
+        "startMs": 8490,
+        "endMs": 8650
+      },
+      {
+        "text": "separado",
+        "startMs": 8730,
+        "endMs": 9130
+      },
+      {
+        "text": "pro",
+        "startMs": 9210,
+        "endMs": 9290
+      }
+    ],
+    [
+      {
+        "text": "meu",
+        "startMs": 9330,
+        "endMs": 9557
+      },
+      {
+        "text": "intervalo.",
+        "startMs": 9743,
+        "endMs": 10330
+      }
+    ],
+    [
+      {
+        "text": "Fui",
+        "startMs": 10460,
+        "endMs": 10620
+      },
+      {
+        "text": "pegar",
+        "startMs": 10700,
+        "endMs": 10940
+      },
+      {
+        "text": "a",
+        "startMs": 10967,
+        "endMs": 10993
+      },
+      {
+        "text": "caneca",
+        "startMs": 11020,
+        "endMs": 11580
+      }
+    ],
+    [
+      {
+        "text": "e",
+        "startMs": 11660,
+        "endMs": 11740
+      },
+      {
+        "text": "bati",
+        "startMs": 11847,
+        "endMs": 12060
+      },
+      {
+        "text": "na",
+        "startMs": 12100,
+        "endMs": 12140
+      },
+      {
+        "text": "bandeja",
+        "startMs": 12220,
+        "endMs": 12700
+      }
+    ],
+    [
+      {
+        "text": "com",
+        "startMs": 12780,
+        "endMs": 12860
+      },
+      {
+        "text": "o",
+        "startMs": 12887,
+        "endMs": 12913
+      },
+      {
+        "text": "cotovelo.",
+        "startMs": 12940,
+        "endMs": 13820
+      }
+    ],
+    [
+      {
+        "text": "Pera.",
+        "startMs": 18240,
+        "endMs": 18640
+      }
+    ],
+    [
+      {
+        "text": "Só",
+        "startMs": 19280,
+        "endMs": 19440
+      },
+      {
+        "text": "um",
+        "startMs": 19480,
+        "endMs": 19520
+      },
+      {
+        "text": "segundo",
+        "startMs": 19600,
+        "endMs": 19920
+      },
+      {
+        "text": "de",
+        "startMs": 19960,
+        "endMs": 20000
+      }
+    ],
+    [
+      {
+        "text": "silêncio.",
+        "startMs": 20080,
+        "endMs": 20960
+      }
+    ],
+    [
+      {
+        "text": "A",
+        "startMs": 25030,
+        "endMs": 25110
+      },
+      {
+        "text": "família",
+        "startMs": 25190,
+        "endMs": 25510
+      },
+      {
+        "text": "chegou.",
+        "startMs": 25590,
+        "endMs": 26390
+      }
+    ]
+  ],
+  "lines": [
+    [
+      {
+        "text": "No",
+        "startMs": 740,
+        "endMs": 900
+      },
+      {
+        "text": "meu",
+        "startMs": 940,
+        "endMs": 1060
+      },
+      {
+        "text": "primeiro",
+        "startMs": 1180,
+        "endMs": 1460
+      },
+      {
+        "text": "trampo,",
+        "startMs": 1500,
+        "endMs": 2100
+      },
+      {
+        "text": "a",
+        "startMs": 2140,
+        "endMs": 2180
+      },
+      {
+        "text": "gente",
+        "startMs": 2260,
+        "endMs": 2500
+      },
+      {
+        "text": "parou",
+        "startMs": 2580,
+        "endMs": 2820
+      },
+      {
+        "text": "por",
+        "startMs": 2900,
+        "endMs": 2980
+      },
+      {
+        "text": "causa",
+        "startMs": 3020,
+        "endMs": 3220
+      },
+      {
+        "text": "de",
+        "startMs": 3260,
+        "endMs": 3300
+      },
+      {
+        "text": "um",
+        "startMs": 3420,
+        "endMs": 3540
+      },
+      {
+        "text": "pão",
+        "startMs": 3593,
+        "endMs": 3700
+      },
+      {
+        "text": "de",
+        "startMs": 3780,
+        "endMs": 3940
+      },
+      {
+        "text": "queijo.",
+        "startMs": 4020,
+        "endMs": 4740
+      }
+    ],
+    [
+      {
+        "text": "Era",
+        "startMs": 6570,
+        "endMs": 6810
+      },
+      {
+        "text": "o",
+        "startMs": 6850,
+        "endMs": 6890
+      },
+      {
+        "text": "último",
+        "startMs": 6970,
+        "endMs": 7290
+      },
+      {
+        "text": "da",
+        "startMs": 7330,
+        "endMs": 7370
+      },
+      {
+        "text": "fornada.",
+        "startMs": 7450,
+        "endMs": 8170
+      },
+      {
+        "text": "Eu",
+        "startMs": 8330,
+        "endMs": 8410
+      },
+      {
+        "text": "tinha",
+        "startMs": 8490,
+        "endMs": 8650
+      },
+      {
+        "text": "separado",
+        "startMs": 8730,
+        "endMs": 9130
+      },
+      {
+        "text": "pro",
+        "startMs": 9210,
+        "endMs": 9290
+      },
+      {
+        "text": "meu",
+        "startMs": 9330,
+        "endMs": 9557
+      },
+      {
+        "text": "intervalo.",
+        "startMs": 9743,
+        "endMs": 10330
+      }
+    ],
+    [
+      {
+        "text": "Fui",
+        "startMs": 10460,
+        "endMs": 10620
+      },
+      {
+        "text": "pegar",
+        "startMs": 10700,
+        "endMs": 10940
+      },
+      {
+        "text": "a",
+        "startMs": 10967,
+        "endMs": 10993
+      },
+      {
+        "text": "caneca",
+        "startMs": 11020,
+        "endMs": 11580
+      },
+      {
+        "text": "e",
+        "startMs": 11660,
+        "endMs": 11740
+      },
+      {
+        "text": "bati",
+        "startMs": 11847,
+        "endMs": 12060
+      },
+      {
+        "text": "na",
+        "startMs": 12100,
+        "endMs": 12140
+      },
+      {
+        "text": "bandeja",
+        "startMs": 12220,
+        "endMs": 12700
+      },
+      {
+        "text": "com",
+        "startMs": 12780,
+        "endMs": 12860
+      },
+      {
+        "text": "o",
+        "startMs": 12887,
+        "endMs": 12913
+      },
+      {
+        "text": "cotovelo.",
+        "startMs": 12940,
+        "endMs": 13820
+      }
+    ],
+    [
+      {
+        "text": "Pera.",
+        "startMs": 18240,
+        "endMs": 18640
+      },
+      {
+        "text": "Só",
+        "startMs": 19280,
+        "endMs": 19440
+      },
+      {
+        "text": "um",
+        "startMs": 19480,
+        "endMs": 19520
+      },
+      {
+        "text": "segundo",
+        "startMs": 19600,
+        "endMs": 19920
+      },
+      {
+        "text": "de",
+        "startMs": 19960,
+        "endMs": 20000
+      },
+      {
+        "text": "silêncio.",
+        "startMs": 20080,
+        "endMs": 20960
+      }
+    ],
+    [
+      {
+        "text": "A",
+        "startMs": 25030,
+        "endMs": 25110
+      },
+      {
+        "text": "família",
+        "startMs": 25190,
+        "endMs": 25510
+      },
+      {
+        "text": "chegou.",
+        "startMs": 25590,
+        "endMs": 26390
+      }
+    ]
+  ]
+}

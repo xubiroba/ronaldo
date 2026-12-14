@@ -1,0 +1,25 @@
+{
+  "name": "meu-primeiro-trampo-grupo-errado",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio index.tsx",
+    "check": "tsc --noEmit",
+    "board": "remotion render index.tsx Storyboard quadros --sequence --image-format=png --scale=0.33 --gl=angle --concurrency=2 --timeout=180000 && python storyboard.py",
+    "preview": "remotion render index.tsx Previa \"Prévia muda.mp4\" --gl=angle --concurrency=3 --muted --timeout=180000",
+    "final": "remotion render index.tsx GrupoErrado \"Render intermediário.mp4\" --props=final.json --gl=angle --concurrency=1 --crf=17 --timeout=180000 && python muxar-final.py"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.545",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.545",
+    "three": "0.187.0",
+    "tsx": "^4.23.15",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/three": "0.187.0",
+    "typescript": "5.9.3"
+  }
+}

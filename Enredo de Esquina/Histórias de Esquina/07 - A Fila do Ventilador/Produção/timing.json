@@ -1,0 +1,151 @@
+{
+  "cues": [
+    {
+      "start": 1.0,
+      "text": "Na padaria da esquina, o calor tava parado.",
+      "duration": 3.04,
+      "pages": [
+        [
+          {
+            "text": "Na",
+            "startMs": 1000,
+            "endMs": 1160
+          },
+          {
+            "text": "padaria",
+            "startMs": 1240,
+            "endMs": 1640
+          },
+          {
+            "text": "da",
+            "startMs": 1680,
+            "endMs": 1720
+          },
+          {
+            "text": "esquina,",
+            "startMs": 1840,
+            "endMs": 2440
+          }
+        ],
+        [
+          {
+            "text": "o",
+            "startMs": 2480,
+            "endMs": 2520
+          },
+          {
+            "text": "calor",
+            "startMs": 2600,
+            "endMs": 2840
+          }
+        ],
+        [
+          {
+            "text": "tava",
+            "startMs": 2920,
+            "endMs": 3160
+          },
+          {
+            "text": "parado.",
+            "startMs": 3240,
+            "endMs": 4120
+          }
+        ]
+      ]
+    },
+    {
+      "start": 5.65,
+      "text": "Até o padeiro ligar o ventilador.",
+      "duration": 2.08,
+      "pages": [
+        [
+          {
+            "text": "Até",
+            "startMs": 5650,
+            "endMs": 5970
+          },
+          {
+            "text": "o",
+            "startMs": 6010,
+            "endMs": 6050
+          },
+          {
+            "text": "padeiro",
+            "startMs": 6130,
+            "endMs": 6530
+          }
+        ],
+        [
+          {
+            "text": "ligar",
+            "startMs": 6610,
+            "endMs": 6850
+          },
+          {
+            "text": "o",
+            "startMs": 6890,
+            "endMs": 6930
+          },
+          {
+            "text": "ventilador.",
+            "startMs": 7010,
+            "endMs": 7730
+          }
+        ]
+      ]
+    },
+    {
+      "start": 22.05,
+      "text": "Essa fila anda?",
+      "duration": 1.36,
+      "pages": [
+        [
+          {
+            "text": "Essa",
+            "startMs": 22050,
+            "endMs": 22370
+          },
+          {
+            "text": "fila",
+            "startMs": 22450,
+            "endMs": 22770
+          },
+          {
+            "text": "anda?",
+            "startMs": 22850,
+            "endMs": 23490
+          }
+        ]
+      ]
+    },
+    {
+      "start": 26.15,
+      "text": "Pra frente, ainda não.",
+      "duration": 2.0,
+      "pages": [
+        [
+          {
+            "text": "Pra",
+            "startMs": 26150,
+            "endMs": 26310
+          },
+          {
+            "text": "frente,",
+            "startMs": 26470,
+            "endMs": 27270
+          },
+          {
+            "text": "ainda",
+            "startMs": 27350,
+            "endMs": 27670
+          },
+          {
+            "text": "não.",
+            "startMs": 27750,
+            "endMs": 28230
+          }
+        ]
+      ]
+    }
+  ]
+}

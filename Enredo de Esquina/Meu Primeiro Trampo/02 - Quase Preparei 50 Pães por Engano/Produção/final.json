@@ -1,0 +1,503 @@
+{
+  "audio": "Mix final.wav",
+  "anchors": [
+    [
+      0,
+      0
+    ],
+    [
+      44,
+      36
+    ],
+    [
+      149,
+      152
+    ],
+    [
+      166,
+      168
+    ],
+    [
+      198,
+      218
+    ],
+    [
+      313,
+      264
+    ],
+    [
+      360,
+      323
+    ],
+    [
+      376,
+      348
+    ],
+    [
+      397,
+      378
+    ],
+    [
+      437,
+      447
+    ],
+    [
+      481,
+      495
+    ],
+    [
+      532,
+      544
+    ],
+    [
+      554,
+      564
+    ],
+    [
+      595,
+      625
+    ],
+    [
+      634,
+      686
+    ],
+    [
+      653,
+      708
+    ],
+    [
+      697,
+      745
+    ],
+    [
+      713,
+      773
+    ],
+    [
+      744,
+      796
+    ],
+    [
+      816,
+      834
+    ],
+    [
+      829,
+      853
+    ],
+    [
+      851,
+      875
+    ],
+    [
+      900,
+      900
+    ]
+  ],
+  "pages": [
+    [
+      {
+        "text": "No",
+        "startMs": 0,
+        "endMs": 180
+      },
+      {
+        "text": "meu",
+        "startMs": 180,
+        "endMs": 320
+      },
+      {
+        "text": "primeiro",
+        "startMs": 320,
+        "endMs": 660
+      },
+      {
+        "text": "trampo,",
+        "startMs": 660,
+        "endMs": 1320
+      }
+    ],
+    [
+      {
+        "text": "uma",
+        "startMs": 1540,
+        "endMs": 1680
+      },
+      {
+        "text": "cliente",
+        "startMs": 1680,
+        "endMs": 2120
+      }
+    ],
+    [
+      {
+        "text": "mandou",
+        "startMs": 2120,
+        "endMs": 2420
+      },
+      {
+        "text": "um",
+        "startMs": 2420,
+        "endMs": 2540
+      },
+      {
+        "text": "áudio",
+        "startMs": 2540,
+        "endMs": 2840
+      }
+    ],
+    [
+      {
+        "text": "pedindo",
+        "startMs": 2840,
+        "endMs": 3260
+      },
+      {
+        "text": "15",
+        "startMs": 3260,
+        "endMs": 3780
+      },
+      {
+        "text": "pães.",
+        "startMs": 3780,
+        "endMs": 4540
+      }
+    ],
+    [
+      {
+        "text": "Eu",
+        "startMs": 5060,
+        "endMs": 5200
+      },
+      {
+        "text": "ouvi",
+        "startMs": 5200,
+        "endMs": 5520
+      },
+      {
+        "text": "50.",
+        "startMs": 5520,
+        "endMs": 6000
+      }
+    ],
+    [
+      {
+        "text": "Nem",
+        "startMs": 6820,
+        "endMs": 7120
+      },
+      {
+        "text": "perguntei.",
+        "startMs": 7120,
+        "endMs": 7800
+      }
+    ],
+    [
+      {
+        "text": "Queria",
+        "startMs": 8160,
+        "endMs": 8400
+      },
+      {
+        "text": "parecer",
+        "startMs": 8400,
+        "endMs": 8780
+      },
+      {
+        "text": "rápido.",
+        "startMs": 8780,
+        "endMs": 9240
+      }
+    ],
+    [
+      {
+        "text": "Quando",
+        "startMs": 9960,
+        "endMs": 10160
+      },
+      {
+        "text": "eu",
+        "startMs": 10160,
+        "endMs": 10300
+      },
+      {
+        "text": "tava",
+        "startMs": 10300,
+        "endMs": 10420
+      },
+      {
+        "text": "enchendo",
+        "startMs": 10420,
+        "endMs": 10840
+      }
+    ],
+    [
+      {
+        "text": "o",
+        "startMs": 10840,
+        "endMs": 10980
+      },
+      {
+        "text": "segundo",
+        "startMs": 10980,
+        "endMs": 11300
+      },
+      {
+        "text": "saco,",
+        "startMs": 11300,
+        "endMs": 11920
+      }
+    ],
+    [
+      {
+        "text": "meu",
+        "startMs": 12080,
+        "endMs": 12200
+      },
+      {
+        "text": "chefe",
+        "startMs": 12200,
+        "endMs": 12520
+      },
+      {
+        "text": "ouviu",
+        "startMs": 12520,
+        "endMs": 12980
+      }
+    ],
+    [
+      {
+        "text": "o",
+        "startMs": 12980,
+        "endMs": 13040
+      },
+      {
+        "text": "áudio",
+        "startMs": 13040,
+        "endMs": 13280
+      },
+      {
+        "text": "comigo.",
+        "startMs": 13280,
+        "endMs": 13540
+      }
+    ],
+    [
+      {
+        "text": "Aí",
+        "startMs": 14620,
+        "endMs": 14840
+      },
+      {
+        "text": "eu",
+        "startMs": 14840,
+        "endMs": 14940
+      },
+      {
+        "text": "confirmei:",
+        "startMs": 14940,
+        "endMs": 15560
+      }
+    ],
+    [
+      {
+        "text": "15,",
+        "startMs": 16040,
+        "endMs": 16400
+      },
+      {
+        "text": "um",
+        "startMs": 16760,
+        "endMs": 16860
+      },
+      {
+        "text": "cinco?",
+        "startMs": 16860,
+        "endMs": 17120
+      }
+    ],
+    [
+      {
+        "text": "Isso.",
+        "startMs": 17720,
+        "endMs": 18120
+      }
+    ],
+    [
+      {
+        "text": "Na",
+        "startMs": 18820,
+        "endMs": 19020
+      },
+      {
+        "text": "hora",
+        "startMs": 19020,
+        "endMs": 19160
+      },
+      {
+        "text": "de",
+        "startMs": 19160,
+        "endMs": 19320
+      },
+      {
+        "text": "buscar,",
+        "startMs": 19320,
+        "endMs": 19740
+      }
+    ],
+    [
+      {
+        "text": "ela",
+        "startMs": 19920,
+        "endMs": 19980
+      },
+      {
+        "text": "perguntou:",
+        "startMs": 19980,
+        "endMs": 20640
+      }
+    ],
+    [
+      {
+        "text": "dá",
+        "startMs": 21140,
+        "endMs": 21280
+      },
+      {
+        "text": "pra",
+        "startMs": 21280,
+        "endMs": 21400
+      },
+      {
+        "text": "colocar",
+        "startMs": 21400,
+        "endMs": 21780
+      }
+    ],
+    [
+      {
+        "text": "mais",
+        "startMs": 21780,
+        "endMs": 22020
+      },
+      {
+        "text": "dois?",
+        "startMs": 22020,
+        "endMs": 22300
+      }
+    ],
+    [
+      {
+        "text": "Eu",
+        "startMs": 23280,
+        "endMs": 23780
+      },
+      {
+        "text": "olhei",
+        "startMs": 23780,
+        "endMs": 24000
+      }
+    ],
+    [
+      {
+        "text": "para",
+        "startMs": 24000,
+        "endMs": 24140
+      },
+      {
+        "text": "os",
+        "startMs": 24140,
+        "endMs": 24260
+      },
+      {
+        "text": "sacos.",
+        "startMs": 24260,
+        "endMs": 24780
+      }
+    ],
+    [
+      {
+        "text": "Pela",
+        "startMs": 24780,
+        "endMs": 25460
+      },
+      {
+        "text": "primeira",
+        "startMs": 25460,
+        "endMs": 25980
+      },
+      {
+        "text": "vez",
+        "startMs": 25980,
+        "endMs": 26380
+      }
+    ],
+    [
+      {
+        "text": "no",
+        "startMs": 26380,
+        "endMs": 26580
+      },
+      {
+        "text": "dia,",
+        "startMs": 26580,
+        "endMs": 26960
+      }
+    ],
+    [
+      {
+        "text": "eu",
+        "startMs": 27200,
+        "endMs": 27340
+      },
+      {
+        "text": "tava",
+        "startMs": 27340,
+        "endMs": 27620
+      },
+      {
+        "text": "preparado.",
+        "startMs": 27620,
+        "endMs": 28380
+      }
+    ]
+  ],
+  "dialogue": {
+    "worker": [
+      [
+        481,
+        492
+      ],
+      [
+        503,
+        506
+      ],
+      [
+        506,
+        514
+      ]
+    ],
+    "customer": [
+      [
+        634,
+        639
+      ],
+      [
+        638,
+        642
+      ],
+      [
+        642,
+        654
+      ],
+      [
+        653,
+        661
+      ],
+      [
+        661,
+        669
+      ]
+    ]
+  }
+}

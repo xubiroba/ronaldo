@@ -1,0 +1,30 @@
+{
+  "name": "enredo-de-esquina-banco-da-sombra",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Episódio 01 de Histórias de Esquina em Three.js e Remotion.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "studio": "remotion studio index.tsx",
+    "board": "remotion render index.tsx Storyboard quadros --sequence --image-format=png --scale=0.35 --gl=angle --concurrency=1 --timeout=180000",
+    "cover": "remotion still index.tsx CapaReferencia --gl=angle --timeout=180000",
+    "render": "remotion render index.tsx Banco --gl=angle --concurrency=1 --timeout=180000 --crf=17 --audio-bitrate=192k --image-format=jpeg --jpeg-quality=91"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.545",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.545",
+    "three": "0.187.0",
+    "tsx": "^4.23.15",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/three": "0.187.0",
+    "typescript": "5.9.3"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true
+  }
+}

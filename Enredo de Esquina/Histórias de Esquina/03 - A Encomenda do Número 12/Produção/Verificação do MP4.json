@@ -1,0 +1,24 @@
+{
+  "sha256": "e75fe8d5bc7aae5fbf4da39521f61deca31fd179af9137778b5d9c681617a8a8",
+  "resolução": "1080×1920",
+  "fps": 30,
+  "quadros_decodificados": 900,
+  "duração_mp4_s": 30,
+  "codec_vídeo": "H.264",
+  "codec_áudio": "AAC",
+  "amostras_áudio_decodificadas_48kHz": 1440000,
+  "pico_amostra_aac_dbfs": -2.39,
+  "loudness_lufs": -20.3,
+  "true_peak_dbtp": -2.4,
+  "intervalos_pretos_a_partir_de_0_1s": 0,
+  "congelamentos_a_partir_de_0_5s": 0,
+  "quantidade_quadros_continuidade": 24,
+  "pico_e_efeitos_do_mix": {
+    "effects_vs_voice_db": -34.87,
+    "mix_peak_dbfs": -2.39,
+    "duration_s": 30,
+    "voice_source_s": 27.28,
+    "added_pause_s": 0.8
+  },
+  "palavras_confirmadas_no_AAC": 79
+}

@@ -1,0 +1,540 @@
+{
+  "audio": "Mix final.wav",
+  "anchors": [
+    [
+      0,
+      0
+    ],
+    [
+      40,
+      39
+    ],
+    [
+      76,
+      108
+    ],
+    [
+      121,
+      150
+    ],
+    [
+      204,
+      213
+    ],
+    [
+      291,
+      300
+    ],
+    [
+      350,
+      359
+    ],
+    [
+      368,
+      379
+    ],
+    [
+      377,
+      392
+    ],
+    [
+      390,
+      428
+    ],
+    [
+      435,
+      446
+    ],
+    [
+      499,
+      508
+    ],
+    [
+      568,
+      576
+    ],
+    [
+      635,
+      658
+    ],
+    [
+      664,
+      691
+    ],
+    [
+      698,
+      727
+    ],
+    [
+      750,
+      755
+    ],
+    [
+      771,
+      797
+    ],
+    [
+      797,
+      814
+    ],
+    [
+      823,
+      846
+    ],
+    [
+      851,
+      875
+    ],
+    [
+      874,
+      894
+    ],
+    [
+      900,
+      900
+    ]
+  ],
+  "pages": [
+    [
+      {
+        "text": "No",
+        "startMs": 124,
+        "endMs": 240
+      },
+      {
+        "text": "meu",
+        "startMs": 240,
+        "endMs": 360
+      },
+      {
+        "text": "primeiro",
+        "startMs": 360,
+        "endMs": 700
+      },
+      {
+        "text": "dia,",
+        "startMs": 700,
+        "endMs": 1180
+      }
+    ],
+    [
+      {
+        "text": "meu",
+        "startMs": 1540,
+        "endMs": 1680
+      },
+      {
+        "text": "chefe",
+        "startMs": 1680,
+        "endMs": 2020
+      }
+    ],
+    [
+      {
+        "text": "me",
+        "startMs": 2020,
+        "endMs": 2240
+      },
+      {
+        "text": "deu",
+        "startMs": 2240,
+        "endMs": 2380
+      },
+      {
+        "text": "a",
+        "startMs": 2380,
+        "endMs": 2540
+      },
+      {
+        "text": "chave",
+        "startMs": 2540,
+        "endMs": 3020
+      }
+    ],
+    [
+      {
+        "text": "e",
+        "startMs": 3020,
+        "endMs": 3160
+      },
+      {
+        "text": "falou:",
+        "startMs": 3160,
+        "endMs": 3400
+      }
+    ],
+    [
+      {
+        "text": "“Quando",
+        "startMs": 4040,
+        "endMs": 4280
+      },
+      {
+        "text": "o",
+        "startMs": 4280,
+        "endMs": 4460
+      },
+      {
+        "text": "último",
+        "startMs": 4460,
+        "endMs": 4660
+      },
+      {
+        "text": "sair,",
+        "startMs": 4660,
+        "endMs": 5080
+      }
+    ],
+    [
+      {
+        "text": "pode",
+        "startMs": 5540,
+        "endMs": 5660
+      },
+      {
+        "text": "fechar.”",
+        "startMs": 5660,
+        "endMs": 6100
+      }
+    ],
+    [
+      {
+        "text": "Saiu",
+        "startMs": 6880,
+        "endMs": 7280
+      },
+      {
+        "text": "uma",
+        "startMs": 7280,
+        "endMs": 7440
+      },
+      {
+        "text": "senhora",
+        "startMs": 7440,
+        "endMs": 7920
+      }
+    ],
+    [
+      {
+        "text": "com",
+        "startMs": 7920,
+        "endMs": 8120
+      },
+      {
+        "text": "seis",
+        "startMs": 8120,
+        "endMs": 8560
+      },
+      {
+        "text": "pães.",
+        "startMs": 8560,
+        "endMs": 9280
+      }
+    ],
+    [
+      {
+        "text": "Esperei",
+        "startMs": 9780,
+        "endMs": 10180
+      },
+      {
+        "text": "ela",
+        "startMs": 10180,
+        "endMs": 10380
+      },
+      {
+        "text": "dobrar",
+        "startMs": 10380,
+        "endMs": 10780
+      }
+    ],
+    [
+      {
+        "text": "a",
+        "startMs": 10780,
+        "endMs": 10900
+      },
+      {
+        "text": "esquina,",
+        "startMs": 10900,
+        "endMs": 11400
+      }
+    ],
+    [
+      {
+        "text": "apaguei",
+        "startMs": 11740,
+        "endMs": 12200
+      },
+      {
+        "text": "a",
+        "startMs": 12200,
+        "endMs": 12280
+      },
+      {
+        "text": "luz",
+        "startMs": 12280,
+        "endMs": 12500
+      }
+    ],
+    [
+      {
+        "text": "e",
+        "startMs": 12500,
+        "endMs": 12900
+      },
+      {
+        "text": "tranquei",
+        "startMs": 12900,
+        "endMs": 13380
+      },
+      {
+        "text": "tudo.",
+        "startMs": 13380,
+        "endMs": 13820
+      }
+    ],
+    [
+      {
+        "text": "Tava",
+        "startMs": 14620,
+        "endMs": 14840
+      },
+      {
+        "text": "no",
+        "startMs": 14840,
+        "endMs": 15040
+      },
+      {
+        "text": "ponto",
+        "startMs": 15040,
+        "endMs": 15340
+      }
+    ],
+    [
+      {
+        "text": "de",
+        "startMs": 15340,
+        "endMs": 15620
+      },
+      {
+        "text": "ônibus",
+        "startMs": 15620,
+        "endMs": 16100
+      }
+    ],
+    [
+      {
+        "text": "quando",
+        "startMs": 16100,
+        "endMs": 16300
+      },
+      {
+        "text": "ele",
+        "startMs": 16300,
+        "endMs": 16480
+      },
+      {
+        "text": "me",
+        "startMs": 16480,
+        "endMs": 16640
+      },
+      {
+        "text": "ligou.",
+        "startMs": 16640,
+        "endMs": 16940
+      }
+    ],
+    [
+      {
+        "text": "Fechou",
+        "startMs": 17540,
+        "endMs": 17880
+      },
+      {
+        "text": "a",
+        "startMs": 17880,
+        "endMs": 17980
+      },
+      {
+        "text": "padaria?",
+        "startMs": 17980,
+        "endMs": 18360
+      }
+    ],
+    [
+      {
+        "text": "Fechei.",
+        "startMs": 19060,
+        "endMs": 19540
+      }
+    ],
+    [
+      {
+        "text": "Então",
+        "startMs": 20020,
+        "endMs": 20340
+      },
+      {
+        "text": "volta.",
+        "startMs": 20340,
+        "endMs": 20640
+      }
+    ],
+    [
+      {
+        "text": "Falto",
+        "startMs": 21120,
+        "endMs": 21300
+      },
+      {
+        "text": "eu.",
+        "startMs": 21300,
+        "endMs": 21620
+      }
+    ],
+    [
+      {
+        "text": "Quando",
+        "startMs": 22240,
+        "endMs": 22460
+      },
+      {
+        "text": "cheguei,",
+        "startMs": 22460,
+        "endMs": 23160
+      }
+    ],
+    [
+      {
+        "text": "ele",
+        "startMs": 23280,
+        "endMs": 23420
+      },
+      {
+        "text": "tava",
+        "startMs": 23420,
+        "endMs": 23620
+      },
+      {
+        "text": "atrás",
+        "startMs": 23620,
+        "endMs": 24080
+      }
+    ],
+    [
+      {
+        "text": "do",
+        "startMs": 24080,
+        "endMs": 24280
+      },
+      {
+        "text": "vidro,",
+        "startMs": 24280,
+        "endMs": 24740
+      }
+    ],
+    [
+      {
+        "text": "comendo",
+        "startMs": 24860,
+        "endMs": 25220
+      },
+      {
+        "text": "um",
+        "startMs": 25220,
+        "endMs": 25380
+      },
+      {
+        "text": "pão.",
+        "startMs": 25380,
+        "endMs": 25640
+      }
+    ],
+    [
+      {
+        "text": "Quer",
+        "startMs": 26560,
+        "endMs": 26740
+      },
+      {
+        "text": "um?",
+        "startMs": 26740,
+        "endMs": 26960
+      }
+    ],
+    [
+      {
+        "text": "Quero.",
+        "startMs": 27420,
+        "endMs": 27820
+      }
+    ],
+    [
+      {
+        "text": "Então",
+        "startMs": 28380,
+        "endMs": 28700
+      },
+      {
+        "text": "abre.",
+        "startMs": 28700,
+        "endMs": 29020
+      }
+    ]
+  ],
+  "dialogue": {
+    "boss": [
+      [
+        121,
+        129
+      ],
+      [
+        128,
+        134
+      ],
+      [
+        134,
+        140
+      ],
+      [
+        140,
+        153
+      ],
+      [
+        166,
+        170
+      ],
+      [
+        170,
+        183
+      ],
+      [
+        797,
+        803
+      ],
+      [
+        802,
+        809
+      ],
+      [
+        851,
+        861
+      ],
+      [
+        861,
+        871
+      ]
+    ],
+    "worker": [
+      [
+        572,
+        587
+      ],
+      [
+        823,
+        835
+      ]
+    ]
+  }
+}

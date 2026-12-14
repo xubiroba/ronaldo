@@ -1,0 +1,17 @@
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.remotion/
+.cache/
+.obsidian/
+.env
+.env.*
+*.log
+*.pem
+*.key
+/auth-keyring.json
+/saidas/
+/blocky-studio/out/
+

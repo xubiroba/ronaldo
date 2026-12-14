@@ -1,0 +1,736 @@
+{
+  "words": [
+    {
+      "text": "Rodrigo?",
+      "startMs": 0,
+      "endMs": 976
+    },
+    {
+      "text": "No",
+      "startMs": 1268,
+      "endMs": 1366
+    },
+    {
+      "text": "começo",
+      "startMs": 1463,
+      "endMs": 1756
+    },
+    {
+      "text": "do",
+      "startMs": 1854,
+      "endMs": 1951
+    },
+    {
+      "text": "turno,",
+      "startMs": 2049,
+      "endMs": 2537
+    },
+    {
+      "text": "meu",
+      "startMs": 2585,
+      "endMs": 2732
+    },
+    {
+      "text": "chefe",
+      "startMs": 2829,
+      "endMs": 3122
+    },
+    {
+      "text": "me",
+      "startMs": 3171,
+      "endMs": 3220
+    },
+    {
+      "text": "estendeu",
+      "startMs": 3317,
+      "endMs": 3643
+    },
+    {
+      "text": "um",
+      "startMs": 3674,
+      "endMs": 3707
+    },
+    {
+      "text": "crachá.",
+      "startMs": 3805,
+      "endMs": 4390
+    },
+    {
+      "text": "O",
+      "startMs": 4780,
+      "endMs": 4878
+    },
+    {
+      "text": "seu",
+      "startMs": 4976,
+      "endMs": 5171
+    },
+    {
+      "text": "não",
+      "startMs": 5204,
+      "endMs": 5268
+    },
+    {
+      "text": "chegou.",
+      "startMs": 5366,
+      "endMs": 6000
+    },
+    {
+      "text": "Usa",
+      "startMs": 6244,
+      "endMs": 6537
+    },
+    {
+      "text": "esse",
+      "startMs": 6683,
+      "endMs": 6829
+    },
+    {
+      "text": "hoje.",
+      "startMs": 6878,
+      "endMs": 7561
+    },
+    {
+      "text": "Na",
+      "startMs": 7902,
+      "endMs": 8000
+    },
+    {
+      "text": "primeira",
+      "startMs": 8098,
+      "endMs": 8488
+    },
+    {
+      "text": "venda:",
+      "startMs": 8585,
+      "endMs": 9463
+    },
+    {
+      "text": "valeu,",
+      "startMs": 9561,
+      "endMs": 10016
+    },
+    {
+      "text": "Rodrigo.",
+      "startMs": 10082,
+      "endMs": 10634
+    },
+    {
+      "text": "Depois:",
+      "startMs": 11122,
+      "endMs": 12049
+    },
+    {
+      "text": "Rodrigo,",
+      "startMs": 12293,
+      "endMs": 12976
+    },
+    {
+      "text": "três",
+      "startMs": 13073,
+      "endMs": 13268
+    },
+    {
+      "text": "pães.",
+      "startMs": 13366,
+      "endMs": 13951
+    },
+    {
+      "text": "O",
+      "startMs": 14244,
+      "endMs": 14341
+    },
+    {
+      "text": "Rodrigo",
+      "startMs": 14439,
+      "endMs": 14829
+    },
+    {
+      "text": "saiu",
+      "startMs": 14927,
+      "endMs": 15220
+    },
+    {
+      "text": "do",
+      "startMs": 15268,
+      "endMs": 15317
+    },
+    {
+      "text": "estoque",
+      "startMs": 15512,
+      "endMs": 15805
+    },
+    {
+      "text": "com",
+      "startMs": 15902,
+      "endMs": 16000
+    },
+    {
+      "text": "uma",
+      "startMs": 16098,
+      "endMs": 16195
+    },
+    {
+      "text": "caixa",
+      "startMs": 16293,
+      "endMs": 16683
+    },
+    {
+      "text": "bem",
+      "startMs": 16878,
+      "endMs": 17073
+    },
+    {
+      "text": "na",
+      "startMs": 17171,
+      "endMs": 17268
+    },
+    {
+      "text": "hora.",
+      "startMs": 17463,
+      "endMs": 17902
+    },
+    {
+      "text": "Rodrigo,",
+      "startMs": 18146,
+      "endMs": 18829
+    },
+    {
+      "text": "corta",
+      "startMs": 18878,
+      "endMs": 19122
+    },
+    {
+      "text": "esse",
+      "startMs": 19220,
+      "endMs": 19317
+    },
+    {
+      "text": "pão",
+      "startMs": 19366,
+      "endMs": 19512
+    },
+    {
+      "text": "pra",
+      "startMs": 19561,
+      "endMs": 19610
+    },
+    {
+      "text": "mim?",
+      "startMs": 19707,
+      "endMs": 20146
+    },
+    {
+      "text": "O",
+      "startMs": 20390,
+      "endMs": 20439
+    },
+    {
+      "text": "cliente",
+      "startMs": 20488,
+      "endMs": 20976
+    },
+    {
+      "text": "já",
+      "startMs": 21024,
+      "endMs": 21171
+    },
+    {
+      "text": "ia",
+      "startMs": 21317,
+      "endMs": 21463
+    },
+    {
+      "text": "passar",
+      "startMs": 21610,
+      "endMs": 21854
+    },
+    {
+      "text": "o",
+      "startMs": 21902,
+      "endMs": 21951
+    },
+    {
+      "text": "pão.",
+      "startMs": 22049,
+      "endMs": 22537
+    },
+    {
+      "text": "Viu",
+      "startMs": 22732,
+      "endMs": 22927
+    },
+    {
+      "text": "as",
+      "startMs": 23024,
+      "endMs": 23122
+    },
+    {
+      "text": "duas",
+      "startMs": 23220,
+      "endMs": 23512
+    },
+    {
+      "text": "mãos",
+      "startMs": 23610,
+      "endMs": 23805
+    },
+    {
+      "text": "estendidas",
+      "startMs": 23902,
+      "endMs": 24683
+    },
+    {
+      "text": "e",
+      "startMs": 24780,
+      "endMs": 24878
+    },
+    {
+      "text": "puxou",
+      "startMs": 24976,
+      "endMs": 25366
+    },
+    {
+      "text": "de",
+      "startMs": 25463,
+      "endMs": 25561
+    },
+    {
+      "text": "volta.",
+      "startMs": 25659,
+      "endMs": 26341
+    },
+    {
+      "text": "Você",
+      "startMs": 26634,
+      "endMs": 26927
+    },
+    {
+      "text": "é",
+      "startMs": 26976,
+      "endMs": 27024
+    },
+    {
+      "text": "o",
+      "startMs": 27073,
+      "endMs": 27122
+    },
+    {
+      "text": "Rodrigo?",
+      "startMs": 27220,
+      "endMs": 28000
+    },
+    {
+      "text": "Até",
+      "startMs": 28743,
+      "endMs": 29002
+    },
+    {
+      "text": "as",
+      "startMs": 29068,
+      "endMs": 29133
+    },
+    {
+      "text": "seis.",
+      "startMs": 29230,
+      "endMs": 29913
+    }
+  ],
+  "pages": [
+    [
+      {
+        "text": "Rodrigo?",
+        "startMs": 0,
+        "endMs": 976
+      }
+    ],
+    [
+      {
+        "text": "No",
+        "startMs": 1268,
+        "endMs": 1366
+      },
+      {
+        "text": "começo",
+        "startMs": 1463,
+        "endMs": 1756
+      },
+      {
+        "text": "do",
+        "startMs": 1854,
+        "endMs": 1951
+      },
+      {
+        "text": "turno,",
+        "startMs": 2049,
+        "endMs": 2537
+      }
+    ],
+    [
+      {
+        "text": "meu",
+        "startMs": 2585,
+        "endMs": 2732
+      },
+      {
+        "text": "chefe",
+        "startMs": 2829,
+        "endMs": 3122
+      }
+    ],
+    [
+      {
+        "text": "me",
+        "startMs": 3171,
+        "endMs": 3220
+      },
+      {
+        "text": "estendeu",
+        "startMs": 3317,
+        "endMs": 3643
+      },
+      {
+        "text": "um",
+        "startMs": 3674,
+        "endMs": 3707
+      },
+      {
+        "text": "crachá.",
+        "startMs": 3805,
+        "endMs": 4390
+      }
+    ],
+    [
+      {
+        "text": "O",
+        "startMs": 4780,
+        "endMs": 4878
+      },
+      {
+        "text": "seu",
+        "startMs": 4976,
+        "endMs": 5171
+      },
+      {
+        "text": "não",
+        "startMs": 5204,
+        "endMs": 5268
+      },
+      {
+        "text": "chegou.",
+        "startMs": 5366,
+        "endMs": 6000
+      }
+    ],
+    [
+      {
+        "text": "Usa",
+        "startMs": 6244,
+        "endMs": 6537
+      },
+      {
+        "text": "esse",
+        "startMs": 6683,
+        "endMs": 6829
+      },
+      {
+        "text": "hoje.",
+        "startMs": 6878,
+        "endMs": 7561
+      }
+    ],
+    [
+      {
+        "text": "Na",
+        "startMs": 7902,
+        "endMs": 8000
+      },
+      {
+        "text": "primeira",
+        "startMs": 8098,
+        "endMs": 8488
+      },
+      {
+        "text": "venda:",
+        "startMs": 8585,
+        "endMs": 9463
+      }
+    ],
+    [
+      {
+        "text": "valeu,",
+        "startMs": 9561,
+        "endMs": 10016
+      },
+      {
+        "text": "Rodrigo.",
+        "startMs": 10082,
+        "endMs": 10634
+      }
+    ],
+    [
+      {
+        "text": "Depois:",
+        "startMs": 11122,
+        "endMs": 12049
+      }
+    ],
+    [
+      {
+        "text": "Rodrigo,",
+        "startMs": 12293,
+        "endMs": 12976
+      },
+      {
+        "text": "três",
+        "startMs": 13073,
+        "endMs": 13268
+      },
+      {
+        "text": "pães.",
+        "startMs": 13366,
+        "endMs": 13951
+      }
+    ],
+    [
+      {
+        "text": "O",
+        "startMs": 14244,
+        "endMs": 14341
+      },
+      {
+        "text": "Rodrigo",
+        "startMs": 14439,
+        "endMs": 14829
+      }
+    ],
+    [
+      {
+        "text": "saiu",
+        "startMs": 14927,
+        "endMs": 15220
+      },
+      {
+        "text": "do",
+        "startMs": 15268,
+        "endMs": 15317
+      },
+      {
+        "text": "estoque",
+        "startMs": 15512,
+        "endMs": 15805
+      }
+    ],
+    [
+      {
+        "text": "com",
+        "startMs": 15902,
+        "endMs": 16000
+      },
+      {
+        "text": "uma",
+        "startMs": 16098,
+        "endMs": 16195
+      },
+      {
+        "text": "caixa",
+        "startMs": 16293,
+        "endMs": 16683
+      }
+    ],
+    [
+      {
+        "text": "bem",
+        "startMs": 16878,
+        "endMs": 17073
+      },
+      {
+        "text": "na",
+        "startMs": 17171,
+        "endMs": 17268
+      },
+      {
+        "text": "hora.",
+        "startMs": 17463,
+        "endMs": 17902
+      }
+    ],
+    [
+      {
+        "text": "Rodrigo,",
+        "startMs": 18146,
+        "endMs": 18829
+      }
+    ],
+    [
+      {
+        "text": "corta",
+        "startMs": 18878,
+        "endMs": 19122
+      },
+      {
+        "text": "esse",
+        "startMs": 19220,
+        "endMs": 19317
+      },
+      {
+        "text": "pão",
+        "startMs": 19366,
+        "endMs": 19512
+      },
+      {
+        "text": "pra",
+        "startMs": 19561,
+        "endMs": 19610
+      },
+      {
+        "text": "mim?",
+        "startMs": 19707,
+        "endMs": 20146
+      }
+    ],
+    [
+      {
+        "text": "O",
+        "startMs": 20390,
+        "endMs": 20439
+      },
+      {
+        "text": "cliente",
+        "startMs": 20488,
+        "endMs": 20976
+      },
+      {
+        "text": "já",
+        "startMs": 21024,
+        "endMs": 21171
+      },
+      {
+        "text": "ia",
+        "startMs": 21317,
+        "endMs": 21463
+      }
+    ],
+    [
+      {
+        "text": "passar",
+        "startMs": 21610,
+        "endMs": 21854
+      },
+      {
+        "text": "o",
+        "startMs": 21902,
+        "endMs": 21951
+      },
+      {
+        "text": "pão.",
+        "startMs": 22049,
+        "endMs": 22537
+      }
+    ],
+    [
+      {
+        "text": "Viu",
+        "startMs": 22732,
+        "endMs": 22927
+      },
+      {
+        "text": "as",
+        "startMs": 23024,
+        "endMs": 23122
+      },
+      {
+        "text": "duas",
+        "startMs": 23220,
+        "endMs": 23512
+      },
+      {
+        "text": "mãos",
+        "startMs": 23610,
+        "endMs": 23805
+      }
+    ],
+    [
+      {
+        "text": "estendidas",
+        "startMs": 23902,
+        "endMs": 24683
+      }
+    ],
+    [
+      {
+        "text": "e",
+        "startMs": 24780,
+        "endMs": 24878
+      },
+      {
+        "text": "puxou",
+        "startMs": 24976,
+        "endMs": 25366
+      },
+      {
+        "text": "de",
+        "startMs": 25463,
+        "endMs": 25561
+      },
+      {
+        "text": "volta.",
+        "startMs": 25659,
+        "endMs": 26341
+      }
+    ],
+    [
+      {
+        "text": "Você",
+        "startMs": 26634,
+        "endMs": 26927
+      },
+      {
+        "text": "é",
+        "startMs": 26976,
+        "endMs": 27024
+      },
+      {
+        "text": "o",
+        "startMs": 27073,
+        "endMs": 27122
+      },
+      {
+        "text": "Rodrigo?",
+        "startMs": 27220,
+        "endMs": 28000
+      }
+    ],
+    [
+      {
+        "text": "Até",
+        "startMs": 28743,
+        "endMs": 29002
+      },
+      {
+        "text": "as",
+        "startMs": 29068,
+        "endMs": 29133
+      },
+      {
+        "text": "seis.",
+        "startMs": 29230,
+        "endMs": 29913
+      }
+    ]
+  ],
+  "marks": [
+    0.5487804878048781,
+    1.2682926829268293,
+    3.780487804878049,
+    7.829268292682928,
+    11.097560975609756,
+    14.219512195121952,
+    18.097560975609756,
+    21.426829268292686,
+    22.71951219512195,
+    26.58536585365854,
+    27.975609756097565,
+    28.71829268292683
+  ]
+}

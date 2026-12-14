@@ -1,0 +1,333 @@
+{
+  "pages": [
+    [
+      {
+        "text": "Todo",
+        "startMs": 430,
+        "endMs": 750
+      },
+      {
+        "text": "dia,",
+        "startMs": 830,
+        "endMs": 1310
+      },
+      {
+        "text": "às",
+        "startMs": 1350,
+        "endMs": 1470
+      },
+      {
+        "text": "seis,",
+        "startMs": 1550,
+        "endMs": 2190
+      }
+    ],
+    [
+      {
+        "text": "aquela",
+        "startMs": 2270,
+        "endMs": 2510
+      },
+      {
+        "text": "janela",
+        "startMs": 2550,
+        "endMs": 2830
+      },
+      {
+        "text": "acendia",
+        "startMs": 2910,
+        "endMs": 3310
+      }
+    ],
+    [
+      {
+        "text": "por",
+        "startMs": 3390,
+        "endMs": 3630
+      },
+      {
+        "text": "três",
+        "startMs": 3710,
+        "endMs": 3830
+      },
+      {
+        "text": "segundos.",
+        "startMs": 3870,
+        "endMs": 4590
+      }
+    ],
+    [
+      {
+        "text": "A",
+        "startMs": 5680,
+        "endMs": 5760
+      },
+      {
+        "text": "padaria",
+        "startMs": 5840,
+        "endMs": 6240
+      },
+      {
+        "text": "já",
+        "startMs": 6280,
+        "endMs": 6360
+      },
+      {
+        "text": "estava",
+        "startMs": 6400,
+        "endMs": 6720
+      },
+      {
+        "text": "fechada.",
+        "startMs": 6800,
+        "endMs": 7280
+      }
+    ],
+    [
+      {
+        "text": "Nando",
+        "startMs": 7760,
+        "endMs": 8080
+      },
+      {
+        "text": "resolveu",
+        "startMs": 8280,
+        "endMs": 8520
+      },
+      {
+        "text": "esperar",
+        "startMs": 8560,
+        "endMs": 8960
+      }
+    ],
+    [
+      {
+        "text": "do",
+        "startMs": 9040,
+        "endMs": 9120
+      },
+      {
+        "text": "outro",
+        "startMs": 9200,
+        "endMs": 9360
+      },
+      {
+        "text": "lado.",
+        "startMs": 9440,
+        "endMs": 9760
+      }
+    ],
+    [
+      {
+        "text": "Quando",
+        "startMs": 13270,
+        "endMs": 13510
+      },
+      {
+        "text": "deu",
+        "startMs": 13590,
+        "endMs": 13830
+      },
+      {
+        "text": "seis,",
+        "startMs": 13910,
+        "endMs": 14470
+      }
+    ],
+    [
+      {
+        "text": "o",
+        "startMs": 14510,
+        "endMs": 14550
+      },
+      {
+        "text": "primeiro",
+        "startMs": 14710,
+        "endMs": 15030
+      },
+      {
+        "text": "ônibus",
+        "startMs": 15110,
+        "endMs": 15510
+      }
+    ],
+    [
+      {
+        "text": "dobrou",
+        "startMs": 15630,
+        "endMs": 15910
+      },
+      {
+        "text": "a",
+        "startMs": 15950,
+        "endMs": 15990
+      },
+      {
+        "text": "esquina.",
+        "startMs": 16070,
+        "endMs": 16470
+      }
+    ],
+    [
+      {
+        "text": "Os",
+        "startMs": 18240,
+        "endMs": 18400
+      },
+      {
+        "text": "faróis",
+        "startMs": 18520,
+        "endMs": 18880
+      }
+    ],
+    [
+      {
+        "text": "se",
+        "startMs": 18920,
+        "endMs": 18960
+      },
+      {
+        "text": "refletiram",
+        "startMs": 19040,
+        "endMs": 19600
+      },
+      {
+        "text": "no",
+        "startMs": 19680,
+        "endMs": 19760
+      },
+      {
+        "text": "vidro.",
+        "startMs": 19880,
+        "endMs": 20160
+      }
+    ],
+    [
+      {
+        "text": "Lá",
+        "startMs": 20560,
+        "endMs": 20720
+      },
+      {
+        "text": "dentro,",
+        "startMs": 20880,
+        "endMs": 21360
+      },
+      {
+        "text": "continuou",
+        "startMs": 21520,
+        "endMs": 21840
+      },
+      {
+        "text": "escuro.",
+        "startMs": 21920,
+        "endMs": 22400
+      }
+    ],
+    [
+      {
+        "text": "Da",
+        "startMs": 24510,
+        "endMs": 24670
+      },
+      {
+        "text": "rua",
+        "startMs": 24750,
+        "endMs": 25070
+      },
+      {
+        "text": "dava",
+        "startMs": 25150,
+        "endMs": 25390
+      },
+      {
+        "text": "pra",
+        "startMs": 25430,
+        "endMs": 25470
+      }
+    ],
+    [
+      {
+        "text": "ver",
+        "startMs": 25550,
+        "endMs": 25630
+      },
+      {
+        "text": "os",
+        "startMs": 25710,
+        "endMs": 25790
+      },
+      {
+        "text": "dois",
+        "startMs": 25830,
+        "endMs": 26030
+      },
+      {
+        "text": "juntos.",
+        "startMs": 26110,
+        "endMs": 26590
+      }
+    ],
+    [
+      {
+        "text": "Era",
+        "startMs": 26990,
+        "endMs": 27230
+      },
+      {
+        "text": "só",
+        "startMs": 27390,
+        "endMs": 27470
+      },
+      {
+        "text": "o",
+        "startMs": 27510,
+        "endMs": 27550
+      },
+      {
+        "text": "reflexo",
+        "startMs": 27670,
+        "endMs": 28070
+      }
+    ],
+    [
+      {
+        "text": "dos",
+        "startMs": 28110,
+        "endMs": 28190
+      },
+      {
+        "text": "faróis.",
+        "startMs": 28270,
+        "endMs": 28750
+      }
+    ]
+  ],
+  "dialogue": [
+    [
+      430,
+      4590,
+      1
+    ],
+    [
+      5680,
+      9760,
+      1
+    ],
+    [
+      13270,
+      16470,
+      1
+    ],
+    [
+      18240,
+      22400,
+      1
+    ],
+    [
+      24510,
+      28750,
+      1
+    ]
+  ]
+}

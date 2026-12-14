@@ -1,0 +1,29 @@
+{
+  "name": "meu-primeiro-trampo-cafe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Blocky-avatar story shorts rendered entirely in code (Three.js + Remotion).",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "studio": "remotion studio index.tsx",
+    "board": "remotion render index.tsx Storyboard quadros --sequence --image-format=png --scale=0.30 --gl=angle --concurrency=2 --timeout=180000",
+    "preview": "remotion render index.tsx Cafe \"04 - Prévia sem locução.mp4\" --scale=0.3 --muted --gl=angle --concurrency=3 --timeout=180000"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.545",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.545",
+    "three": "0.187.0",
+    "tsx": "^4.23.15",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/three": "0.187.0",
+    "typescript": "5.9.3"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true
+  }
+}

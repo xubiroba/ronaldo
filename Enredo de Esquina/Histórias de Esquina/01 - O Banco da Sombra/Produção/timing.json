@@ -1,0 +1,400 @@
+{
+  "pages": [
+    [
+      {
+        "text": "Na",
+        "startMs": 130,
+        "endMs": 347
+      },
+      {
+        "text": "esquina,",
+        "startMs": 347,
+        "endMs": 925
+      }
+    ],
+    [
+      {
+        "text": "tinha",
+        "startMs": 925,
+        "endMs": 1359
+      },
+      {
+        "text": "um",
+        "startMs": 1359,
+        "endMs": 1528
+      },
+      {
+        "text": "banco",
+        "startMs": 1528,
+        "endMs": 1865
+      },
+      {
+        "text": "inteiro",
+        "startMs": 1865,
+        "endMs": 2443
+      }
+    ],
+    [
+      {
+        "text": "e",
+        "startMs": 2443,
+        "endMs": 2805
+      },
+      {
+        "text": "só",
+        "startMs": 2805,
+        "endMs": 3118
+      },
+      {
+        "text": "um",
+        "startMs": 3118,
+        "endMs": 3263
+      }
+    ],
+    [
+      {
+        "text": "pedacinho",
+        "startMs": 3263,
+        "endMs": 3937
+      },
+      {
+        "text": "de",
+        "startMs": 3937,
+        "endMs": 4106
+      },
+      {
+        "text": "sombra.",
+        "startMs": 4106,
+        "endMs": 4660
+      }
+    ],
+    [
+      {
+        "text": "O",
+        "startMs": 5287,
+        "endMs": 5359
+      },
+      {
+        "text": "Nando",
+        "startMs": 5359,
+        "endMs": 5624
+      }
+    ],
+    [
+      {
+        "text": "sentou",
+        "startMs": 5624,
+        "endMs": 6058
+      },
+      {
+        "text": "na",
+        "startMs": 6058,
+        "endMs": 6202
+      },
+      {
+        "text": "ponta.",
+        "startMs": 6202,
+        "endMs": 6732
+      }
+    ],
+    [
+      {
+        "text": "O",
+        "startMs": 7263,
+        "endMs": 7407
+      },
+      {
+        "text": "Beto",
+        "startMs": 7407,
+        "endMs": 7696
+      },
+      {
+        "text": "chegou",
+        "startMs": 7696,
+        "endMs": 8034
+      }
+    ],
+    [
+      {
+        "text": "e",
+        "startMs": 8034,
+        "endMs": 8395
+      },
+      {
+        "text": "pediu",
+        "startMs": 8395,
+        "endMs": 8732
+      },
+      {
+        "text": "um",
+        "startMs": 8732,
+        "endMs": 8829
+      },
+      {
+        "text": "espacinho.",
+        "startMs": 8829,
+        "endMs": 9528
+      }
+    ],
+    [
+      {
+        "text": "A",
+        "startMs": 10130,
+        "endMs": 10299
+      },
+      {
+        "text": "sombra",
+        "startMs": 10299,
+        "endMs": 10732
+      },
+      {
+        "text": "andou.",
+        "startMs": 10732,
+        "endMs": 11070
+      }
+    ],
+    [
+      {
+        "text": "Os",
+        "startMs": 11624,
+        "endMs": 11793
+      },
+      {
+        "text": "dois",
+        "startMs": 11793,
+        "endMs": 11985
+      }
+    ],
+    [
+      {
+        "text": "arrastaram",
+        "startMs": 11985,
+        "endMs": 12708
+      },
+      {
+        "text": "pro",
+        "startMs": 12708,
+        "endMs": 12949
+      },
+      {
+        "text": "lado.",
+        "startMs": 12949,
+        "endMs": 13263
+      }
+    ],
+    [
+      {
+        "text": "Andou",
+        "startMs": 13817,
+        "endMs": 14178
+      },
+      {
+        "text": "de",
+        "startMs": 14178,
+        "endMs": 14323
+      },
+      {
+        "text": "novo.",
+        "startMs": 14323,
+        "endMs": 14612
+      }
+    ],
+    [
+      {
+        "text": "Já",
+        "startMs": 15190,
+        "endMs": 15407
+      },
+      {
+        "text": "tavam",
+        "startMs": 15407,
+        "endMs": 15696
+      },
+      {
+        "text": "dividindo",
+        "startMs": 15696,
+        "endMs": 16299
+      }
+    ],
+    [
+      {
+        "text": "até",
+        "startMs": 16299,
+        "endMs": 16564
+      },
+      {
+        "text": "o",
+        "startMs": 16564,
+        "endMs": 16732
+      },
+      {
+        "text": "suor.",
+        "startMs": 16732,
+        "endMs": 17190
+      }
+    ],
+    [
+      {
+        "text": "Dona",
+        "startMs": 17793,
+        "endMs": 18154
+      },
+      {
+        "text": "Cida",
+        "startMs": 18154,
+        "endMs": 18443
+      },
+      {
+        "text": "chegou,",
+        "startMs": 18443,
+        "endMs": 18877
+      }
+    ],
+    [
+      {
+        "text": "puxou",
+        "startMs": 19335,
+        "endMs": 19672
+      },
+      {
+        "text": "uma",
+        "startMs": 19672,
+        "endMs": 19841
+      },
+      {
+        "text": "cadeira",
+        "startMs": 19841,
+        "endMs": 20275
+      }
+    ],
+    [
+      {
+        "text": "pra",
+        "startMs": 20275,
+        "endMs": 20588
+      },
+      {
+        "text": "sombra",
+        "startMs": 20588,
+        "endMs": 20949
+      },
+      {
+        "text": "da",
+        "startMs": 20949,
+        "endMs": 21070
+      },
+      {
+        "text": "marquise",
+        "startMs": 21070,
+        "endMs": 21720
+      }
+    ],
+    [
+      {
+        "text": "e",
+        "startMs": 21720,
+        "endMs": 22010
+      },
+      {
+        "text": "sentou.",
+        "startMs": 22010,
+        "endMs": 22516
+      }
+    ],
+    [
+      {
+        "text": "O",
+        "startMs": 23046,
+        "endMs": 23190
+      },
+      {
+        "text": "Beto",
+        "startMs": 23190,
+        "endMs": 23503
+      },
+      {
+        "text": "perguntou:",
+        "startMs": 23503,
+        "endMs": 24130
+      }
+    ],
+    [
+      {
+        "text": "trouxe",
+        "startMs": 24684,
+        "endMs": 25070
+      },
+      {
+        "text": "outra?",
+        "startMs": 25070,
+        "endMs": 25359
+      }
+    ],
+    [
+      {
+        "text": "Trouxe.",
+        "startMs": 25985,
+        "endMs": 26612
+      }
+    ],
+    [
+      {
+        "text": "Mas",
+        "startMs": 26925,
+        "endMs": 27142
+      },
+      {
+        "text": "tá",
+        "startMs": 27142,
+        "endMs": 27359
+      },
+      {
+        "text": "no",
+        "startMs": 27359,
+        "endMs": 27479
+      },
+      {
+        "text": "sol.",
+        "startMs": 27479,
+        "endMs": 27817
+      }
+    ]
+  ],
+  "dialogue": [
+    [
+      24684,
+      25070,
+      1
+    ],
+    [
+      25070,
+      25359,
+      1
+    ],
+    [
+      25985,
+      26612,
+      2
+    ],
+    [
+      26925,
+      27142,
+      2
+    ],
+    [
+      27142,
+      27359,
+      2
+    ],
+    [
+      27359,
+      27479,
+      2
+    ],
+    [
+      27479,
+      27817,
+      2
+    ]
+  ]
+}

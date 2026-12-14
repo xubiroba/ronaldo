@@ -1,0 +1,481 @@
+{
+  "duration": 24.529,
+  "segments": [
+    {
+      "text": "No meu primeiro trampo, uma cliente mandou um áudio pedindo 15 pães.",
+      "words": [
+        {
+          "word": "No",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.8199392557144165
+        },
+        {
+          "word": "meu",
+          "start": 0.16,
+          "end": 0.28,
+          "probability": 0.9916384816169739
+        },
+        {
+          "word": "primeiro",
+          "start": 0.28,
+          "end": 0.58,
+          "probability": 0.9867724776268005
+        },
+        {
+          "word": "trampo,",
+          "start": 0.58,
+          "end": 1.18,
+          "probability": 0.7513614992300669
+        },
+        {
+          "word": "uma",
+          "start": 1.36,
+          "end": 1.48,
+          "probability": 0.9926335215568542
+        },
+        {
+          "word": "cliente",
+          "start": 1.48,
+          "end": 1.88,
+          "probability": 0.9913028180599213
+        },
+        {
+          "word": "mandou",
+          "start": 1.88,
+          "end": 2.14,
+          "probability": 0.9744358658790588
+        },
+        {
+          "word": "um",
+          "start": 2.14,
+          "end": 2.24,
+          "probability": 0.9944071769714355
+        },
+        {
+          "word": "áudio",
+          "start": 2.24,
+          "end": 2.52,
+          "probability": 0.9958804249763489
+        },
+        {
+          "word": "pedindo",
+          "start": 2.52,
+          "end": 2.88,
+          "probability": 0.997372031211853
+        },
+        {
+          "word": "15",
+          "start": 2.88,
+          "end": 3.36,
+          "probability": 0.9425364136695862
+        },
+        {
+          "word": "pães.",
+          "start": 3.36,
+          "end": 4.02,
+          "probability": 0.9742831389109293
+        }
+      ]
+    },
+    {
+      "text": "Eu ouvi 50.",
+      "words": [
+        {
+          "word": "Eu",
+          "start": 4.44,
+          "end": 4.6,
+          "probability": 0.9886903166770935
+        },
+        {
+          "word": "ouvi",
+          "start": 4.6,
+          "end": 4.86,
+          "probability": 0.9655594527721405
+        },
+        {
+          "word": "50.",
+          "start": 4.86,
+          "end": 5.28,
+          "probability": 0.9824891090393066
+        }
+      ]
+    },
+    {
+      "text": "Nem perguntei, queria aparecer rápido.",
+      "words": [
+        {
+          "word": "Nem",
+          "start": 6.04,
+          "end": 6.26,
+          "probability": 0.9816105365753174
+        },
+        {
+          "word": "perguntei,",
+          "start": 6.26,
+          "end": 6.86,
+          "probability": 0.9949467480182648
+        },
+        {
+          "word": "queria",
+          "start": 7.2,
+          "end": 7.4,
+          "probability": 0.9586642980575562
+        },
+        {
+          "word": "aparecer",
+          "start": 7.4,
+          "end": 7.74,
+          "probability": 0.5409839749336243
+        },
+        {
+          "word": "rápido.",
+          "start": 7.74,
+          "end": 8.14,
+          "probability": 0.9902465343475342
+        }
+      ]
+    },
+    {
+      "text": "Quando eu estava enchendo o segundo saco, meu chefe ouvi o áudio comigo.",
+      "words": [
+        {
+          "word": "Quando",
+          "start": 8.78,
+          "end": 8.94,
+          "probability": 0.9950358271598816
+        },
+        {
+          "word": "eu",
+          "start": 8.94,
+          "end": 9.06,
+          "probability": 0.924275815486908
+        },
+        {
+          "word": "estava",
+          "start": 9.06,
+          "end": 9.18,
+          "probability": 0.5411484837532043
+        },
+        {
+          "word": "enchendo",
+          "start": 9.18,
+          "end": 9.54,
+          "probability": 0.9471940398216248
+        },
+        {
+          "word": "o",
+          "start": 9.54,
+          "end": 9.66,
+          "probability": 0.9180281758308411
+        },
+        {
+          "word": "segundo",
+          "start": 9.66,
+          "end": 9.92,
+          "probability": 0.9855102300643921
+        },
+        {
+          "word": "saco,",
+          "start": 9.92,
+          "end": 10.5,
+          "probability": 0.958983302116394
+        },
+        {
+          "word": "meu",
+          "start": 10.64,
+          "end": 10.74,
+          "probability": 0.9345213770866394
+        },
+        {
+          "word": "chefe",
+          "start": 10.74,
+          "end": 11.04,
+          "probability": 0.9790751338005066
+        },
+        {
+          "word": "ouvi",
+          "start": 11.04,
+          "end": 11.34,
+          "probability": 0.978346198797226
+        },
+        {
+          "word": "o",
+          "start": 11.34,
+          "end": 11.44,
+          "probability": 0.7315492630004883
+        },
+        {
+          "word": "áudio",
+          "start": 11.44,
+          "end": 11.7,
+          "probability": 0.998417337735494
+        },
+        {
+          "word": "comigo.",
+          "start": 11.7,
+          "end": 11.9,
+          "probability": 0.9996242523193359
+        }
+      ]
+    },
+    {
+      "text": "Aí eu confirmei.",
+      "words": [
+        {
+          "word": "Aí",
+          "start": 12.56,
+          "end": 12.68,
+          "probability": 0.9652888178825378
+        },
+        {
+          "word": "eu",
+          "start": 12.68,
+          "end": 12.76,
+          "probability": 0.9056791663169861
+        },
+        {
+          "word": "confirmei.",
+          "start": 12.76,
+          "end": 13.32,
+          "probability": 0.9096114238103231
+        }
+      ]
+    },
+    {
+      "text": "15? Um 5?",
+      "words": [
+        {
+          "word": "15?",
+          "start": 13.7,
+          "end": 14.04,
+          "probability": 0.9502598643302917
+        },
+        {
+          "word": "Um",
+          "start": 14.34,
+          "end": 14.46,
+          "probability": 0.6055462956428528
+        },
+        {
+          "word": "5?",
+          "start": 14.46,
+          "end": 14.7,
+          "probability": 0.8075081706047058
+        }
+      ]
+    },
+    {
+      "text": "Isso.",
+      "words": [
+        {
+          "word": "Isso.",
+          "start": 15.22,
+          "end": 15.54,
+          "probability": 0.9877309203147888
+        }
+      ]
+    },
+    {
+      "text": "Na hora de buscar, ela perguntou.",
+      "words": [
+        {
+          "word": "Na",
+          "start": 16.16,
+          "end": 16.36,
+          "probability": 0.9912733435630798
+        },
+        {
+          "word": "hora",
+          "start": 16.36,
+          "end": 16.48,
+          "probability": 0.9993478655815125
+        },
+        {
+          "word": "de",
+          "start": 16.48,
+          "end": 16.62,
+          "probability": 0.997021496295929
+        },
+        {
+          "word": "buscar,",
+          "start": 16.62,
+          "end": 16.96,
+          "probability": 0.9882383942604065
+        },
+        {
+          "word": "ela",
+          "start": 17.14,
+          "end": 17.2,
+          "probability": 0.984933078289032
+        },
+        {
+          "word": "perguntou.",
+          "start": 17.2,
+          "end": 17.8,
+          "probability": 0.9962791502475739
+        }
+      ]
+    },
+    {
+      "text": "Dá pra colocar mais dois?",
+      "words": [
+        {
+          "word": "Dá",
+          "start": 18.24,
+          "end": 18.36,
+          "probability": 0.9480013251304626
+        },
+        {
+          "word": "pra",
+          "start": 18.36,
+          "end": 18.46,
+          "probability": 0.7028528451919556
+        },
+        {
+          "word": "colocar",
+          "start": 18.46,
+          "end": 18.78,
+          "probability": 0.9983355402946472
+        },
+        {
+          "word": "mais",
+          "start": 18.78,
+          "end": 19.0,
+          "probability": 0.9919507503509521
+        },
+        {
+          "word": "dois?",
+          "start": 19.0,
+          "end": 19.24,
+          "probability": 0.8140034079551697
+        }
+      ]
+    },
+    {
+      "text": "Eu olhei para os sacos.",
+      "words": [
+        {
+          "word": "Eu",
+          "start": 20.02,
+          "end": 20.24,
+          "probability": 0.9928374886512756
+        },
+        {
+          "word": "olhei",
+          "start": 20.24,
+          "end": 20.42,
+          "probability": 0.8949362933635712
+        },
+        {
+          "word": "para",
+          "start": 20.42,
+          "end": 20.56,
+          "probability": 0.5776316523551941
+        },
+        {
+          "word": "os",
+          "start": 20.56,
+          "end": 20.66,
+          "probability": 0.7994666695594788
+        },
+        {
+          "word": "sacos.",
+          "start": 20.66,
+          "end": 21.12,
+          "probability": 0.991884857416153
+        }
+      ]
+    },
+    {
+      "text": "Pela primeira vez no dia, eu estava preparado.",
+      "words": [
+        {
+          "word": "Pela",
+          "start": 21.52,
+          "end": 21.7,
+          "probability": 0.9594675302505493
+        },
+        {
+          "word": "primeira",
+          "start": 21.7,
+          "end": 22.16,
+          "probability": 0.9968511462211609
+        },
+        {
+          "word": "vez",
+          "start": 22.16,
+          "end": 22.52,
+          "probability": 0.9984146356582642
+        },
+        {
+          "word": "no",
+          "start": 22.52,
+          "end": 22.7,
+          "probability": 0.9811514019966125
+        },
+        {
+          "word": "dia,",
+          "start": 22.7,
+          "end": 23.06,
+          "probability": 0.9985380172729492
+        },
+        {
+          "word": "eu",
+          "start": 23.32,
+          "end": 23.38,
+          "probability": 0.9884269833564758
+        },
+        {
+          "word": "estava",
+          "start": 23.38,
+          "end": 23.6,
+          "probability": 0.5681830048561096
+        },
+        {
+          "word": "preparado.",
+          "start": 23.6,
+          "end": 24.28,
+          "probability": 0.9918713271617889
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "window": [
+        5.75,
+        8.55
+      ],
+      "text": "Nem perguntei. Queria aparecer rápido."
+    },
+    {
+      "window": [
+        6.98,
+        8.5
+      ],
+      "text": "Queria aparecer rápido."
+    },
+    {
+      "window": [
+        8.52,
+        12.25
+      ],
+      "text": "Quando eu estava enchendo o segundo saco, meu chefe ouviu o áudio comigo."
+    },
+    {
+      "window": [
+        19.78,
+        21.37
+      ],
+      "text": "Eu olhei para os sacos."
+    },
+    {
+      "window": [
+        21.34,
+        24.51
+      ],
+      "text": "Pela primeira vez no dia, eu tava preparado."
+    }
+  ]
+}

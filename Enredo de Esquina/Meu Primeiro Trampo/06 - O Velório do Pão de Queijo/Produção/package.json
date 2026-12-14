@@ -1,0 +1,23 @@
+{
+  "name": "meu-primeiro-trampo-velorio",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio index.tsx",
+    "check": "tsc --noEmit",
+    "board": "remotion render index.tsx Storyboard quadros --sequence --image-format=jpeg --gl=angle --concurrency=1 --timeout=180000",
+    "final": "remotion render index.tsx Velorio intermediario.mp4 --muted --gl=angle --concurrency=1 --crf=17 --timeout=180000"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.545",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.545",
+    "three": "0.187.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/three": "0.187.0",
+    "typescript": "5.9.3"
+  }
+}

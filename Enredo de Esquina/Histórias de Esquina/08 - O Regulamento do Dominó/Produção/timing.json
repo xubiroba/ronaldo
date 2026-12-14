@@ -1,0 +1,218 @@
+{
+  "lines": [
+    {
+      "start": 2.21,
+      "duration": 2.16,
+      "words": [
+        {
+          "text": "Pera",
+          "start": 2.21,
+          "end": 2.37
+        },
+        {
+          "text": "aí.",
+          "start": 2.45,
+          "end": 2.93
+        },
+        {
+          "text": "Essa",
+          "start": 3.17,
+          "end": 3.37
+        },
+        {
+          "text": "jogada",
+          "start": 3.41,
+          "end": 3.73
+        },
+        {
+          "text": "vale?",
+          "start": 3.81,
+          "end": 4.45
+        }
+      ]
+    },
+    {
+      "start": 5.74,
+      "duration": 0.88,
+      "words": [
+        {
+          "text": "Tá",
+          "start": 5.74,
+          "end": 5.9
+        },
+        {
+          "text": "na",
+          "start": 5.94,
+          "end": 5.98
+        },
+        {
+          "text": "mesa.",
+          "start": 6.06,
+          "end": 6.7
+        }
+      ]
+    },
+    {
+      "start": 8.86,
+      "duration": 1.76,
+      "words": [
+        {
+          "text": "Então",
+          "start": 8.86,
+          "end": 9.18
+        },
+        {
+          "text": "confere",
+          "start": 9.26,
+          "end": 9.66
+        },
+        {
+          "text": "no",
+          "start": 9.7,
+          "end": 9.74
+        },
+        {
+          "text": "regulamento.",
+          "start": 9.82,
+          "end": 10.7
+        }
+      ]
+    },
+    {
+      "start": 15.59,
+      "duration": 1.92,
+      "words": [
+        {
+          "text": "Segura,",
+          "start": 15.59,
+          "end": 16.55
+        },
+        {
+          "text": "segura!",
+          "start": 16.63,
+          "end": 17.59
+        }
+      ]
+    },
+    {
+      "start": 25.32,
+      "duration": 1.76,
+      "words": [
+        {
+          "text": "A",
+          "start": 25.32,
+          "end": 25.48
+        },
+        {
+          "text": "mesa",
+          "start": 25.56,
+          "end": 25.96
+        },
+        {
+          "text": "indeferiu.",
+          "start": 26.04,
+          "end": 27.16
+        }
+      ]
+    }
+  ],
+  "pages": [
+    [
+      {
+        "text": "Pera",
+        "start": 2.21,
+        "end": 2.37
+      },
+      {
+        "text": "aí.",
+        "start": 2.45,
+        "end": 2.93
+      }
+    ],
+    [
+      {
+        "text": "Essa",
+        "start": 3.17,
+        "end": 3.37
+      },
+      {
+        "text": "jogada",
+        "start": 3.41,
+        "end": 3.73
+      },
+      {
+        "text": "vale?",
+        "start": 3.81,
+        "end": 4.45
+      }
+    ],
+    [
+      {
+        "text": "Tá",
+        "start": 5.74,
+        "end": 5.9
+      },
+      {
+        "text": "na",
+        "start": 5.94,
+        "end": 5.98
+      },
+      {
+        "text": "mesa.",
+        "start": 6.06,
+        "end": 6.7
+      }
+    ],
+    [
+      {
+        "text": "Então",
+        "start": 8.86,
+        "end": 9.18
+      },
+      {
+        "text": "confere",
+        "start": 9.26,
+        "end": 9.66
+      },
+      {
+        "text": "no",
+        "start": 9.7,
+        "end": 9.74
+      },
+      {
+        "text": "regulamento.",
+        "start": 9.82,
+        "end": 10.7
+      }
+    ],
+    [
+      {
+        "text": "Segura,",
+        "start": 15.59,
+        "end": 16.55
+      },
+      {
+        "text": "segura!",
+        "start": 16.63,
+        "end": 17.59
+      }
+    ],
+    [
+      {
+        "text": "A",
+        "start": 25.32,
+        "end": 25.48
+      },
+      {
+        "text": "mesa",
+        "start": 25.56,
+        "end": 25.96
+      },
+      {
+        "text": "indeferiu.",
+        "start": 26.04,
+        "end": 27.16
+      }
+    ]
+  ]
+}

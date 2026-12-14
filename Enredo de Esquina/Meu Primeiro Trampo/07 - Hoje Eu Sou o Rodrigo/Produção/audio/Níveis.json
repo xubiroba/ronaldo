@@ -1,0 +1,11 @@
+{
+  "voicePeakDbfs": -1.51,
+  "effectsPeakDbfs": -27.96,
+  "mixPeakDbfs": -1.51,
+  "lastWordEndSeconds": 29.913,
+  "model": "eleven_v4",
+  "voice": "brasilero",
+  "language": "pt",
+  "stability": 0.5,
+  "similarity": 0.75
+}

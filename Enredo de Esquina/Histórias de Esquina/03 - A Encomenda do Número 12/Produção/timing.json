@@ -1,0 +1,545 @@
+{
+  "pages": [
+    [
+      {
+        "text": "Três",
+        "startMs": 150,
+        "endMs": 450
+      },
+      {
+        "text": "vizinhos,",
+        "startMs": 450,
+        "endMs": 930
+      }
+    ],
+    [
+      {
+        "text": "três",
+        "startMs": 1370,
+        "endMs": 1590
+      },
+      {
+        "text": "direções.",
+        "startMs": 1590,
+        "endMs": 2090
+      }
+    ],
+    [
+      {
+        "text": "E",
+        "startMs": 2690,
+        "endMs": 2750
+      },
+      {
+        "text": "eu",
+        "startMs": 2750,
+        "endMs": 2830
+      },
+      {
+        "text": "só",
+        "startMs": 2830,
+        "endMs": 2970
+      }
+    ],
+    [
+      {
+        "text": "queria",
+        "startMs": 2970,
+        "endMs": 3250
+      },
+      {
+        "text": "achar",
+        "startMs": 3250,
+        "endMs": 3550
+      },
+      {
+        "text": "a",
+        "startMs": 3550,
+        "endMs": 3670
+      }
+    ],
+    [
+      {
+        "text": "casa",
+        "startMs": 3670,
+        "endMs": 3790
+      },
+      {
+        "text": "doze.",
+        "startMs": 3790,
+        "endMs": 4370
+      }
+    ],
+    [
+      {
+        "text": "Rodei",
+        "startMs": 4930,
+        "endMs": 5290
+      },
+      {
+        "text": "a",
+        "startMs": 5290,
+        "endMs": 5330
+      },
+      {
+        "text": "esquina",
+        "startMs": 5330,
+        "endMs": 5750
+      }
+    ],
+    [
+      {
+        "text": "com",
+        "startMs": 5750,
+        "endMs": 5910
+      },
+      {
+        "text": "a",
+        "startMs": 5910,
+        "endMs": 5990
+      }
+    ],
+    [
+      {
+        "text": "encomenda",
+        "startMs": 5990,
+        "endMs": 6370
+      },
+      {
+        "text": "no",
+        "startMs": 6370,
+        "endMs": 6490
+      },
+      {
+        "text": "braço.",
+        "startMs": 6490,
+        "endMs": 6910
+      }
+    ],
+    [
+      {
+        "text": "O",
+        "startMs": 7370,
+        "endMs": 7470
+      },
+      {
+        "text": "primeiro",
+        "startMs": 7470,
+        "endMs": 7710
+      },
+      {
+        "text": "jurou:",
+        "startMs": 7710,
+        "endMs": 8110
+      }
+    ],
+    [
+      {
+        "text": "é",
+        "startMs": 8410,
+        "endMs": 8570
+      },
+      {
+        "text": "pra",
+        "startMs": 8570,
+        "endMs": 8690
+      },
+      {
+        "text": "lá.",
+        "startMs": 8690,
+        "endMs": 8910
+      }
+    ],
+    [
+      {
+        "text": "A",
+        "startMs": 9350,
+        "endMs": 9470
+      },
+      {
+        "text": "segunda:",
+        "startMs": 9470,
+        "endMs": 9770
+      }
+    ],
+    [
+      {
+        "text": "é",
+        "startMs": 10190,
+        "endMs": 10270
+      },
+      {
+        "text": "do",
+        "startMs": 10270,
+        "endMs": 10370
+      },
+      {
+        "text": "outro",
+        "startMs": 10370,
+        "endMs": 10590
+      },
+      {
+        "text": "lado.",
+        "startMs": 10590,
+        "endMs": 10930
+      }
+    ],
+    [
+      {
+        "text": "O",
+        "startMs": 11410,
+        "endMs": 11490
+      },
+      {
+        "text": "terceiro",
+        "startMs": 11490,
+        "endMs": 11950
+      }
+    ],
+    [
+      {
+        "text": "apontou",
+        "startMs": 11950,
+        "endMs": 12310
+      },
+      {
+        "text": "pra",
+        "startMs": 12310,
+        "endMs": 12450
+      },
+      {
+        "text": "trás",
+        "startMs": 12450,
+        "endMs": 12770
+      }
+    ],
+    [
+      {
+        "text": "de",
+        "startMs": 12770,
+        "endMs": 12910
+      },
+      {
+        "text": "mim.",
+        "startMs": 12910,
+        "endMs": 13070
+      }
+    ],
+    [
+      {
+        "text": "Aí",
+        "startMs": 13610,
+        "endMs": 13790
+      },
+      {
+        "text": "uma",
+        "startMs": 13790,
+        "endMs": 13950
+      },
+      {
+        "text": "menina",
+        "startMs": 13950,
+        "endMs": 14230
+      },
+      {
+        "text": "perguntou:",
+        "startMs": 14230,
+        "endMs": 14790
+      }
+    ],
+    [
+      {
+        "text": "qual",
+        "startMs": 15150,
+        "endMs": 15310
+      },
+      {
+        "text": "é",
+        "startMs": 15310,
+        "endMs": 15410
+      },
+      {
+        "text": "o",
+        "startMs": 15410,
+        "endMs": 15450
+      }
+    ],
+    [
+      {
+        "text": "nome",
+        "startMs": 15450,
+        "endMs": 15610
+      },
+      {
+        "text": "da",
+        "startMs": 15610,
+        "endMs": 15770
+      },
+      {
+        "text": "rua?",
+        "startMs": 15770,
+        "endMs": 15970
+      }
+    ],
+    [
+      {
+        "text": "Olhei",
+        "startMs": 16530,
+        "endMs": 16790
+      },
+      {
+        "text": "o",
+        "startMs": 16790,
+        "endMs": 16890
+      },
+      {
+        "text": "pacote.",
+        "startMs": 16890,
+        "endMs": 17370
+      }
+    ],
+    [
+      {
+        "text": "Ela",
+        "startMs": 17790,
+        "endMs": 17930
+      },
+      {
+        "text": "apontou",
+        "startMs": 17930,
+        "endMs": 18290
+      },
+      {
+        "text": "a",
+        "startMs": 18290,
+        "endMs": 18370
+      },
+      {
+        "text": "placa.",
+        "startMs": 18370,
+        "endMs": 18730
+      }
+    ],
+    [
+      {
+        "text": "O",
+        "startMs": 19210,
+        "endMs": 19290
+      },
+      {
+        "text": "número",
+        "startMs": 19290,
+        "endMs": 19490
+      },
+      {
+        "text": "tava",
+        "startMs": 19490,
+        "endMs": 19730
+      },
+      {
+        "text": "certo.",
+        "startMs": 19730,
+        "endMs": 20150
+      }
+    ],
+    [
+      {
+        "text": "A",
+        "startMs": 20630,
+        "endMs": 20730
+      },
+      {
+        "text": "rua,",
+        "startMs": 20730,
+        "endMs": 21010
+      },
+      {
+        "text": "errada.",
+        "startMs": 21010,
+        "endMs": 21770
+      }
+    ],
+    [
+      {
+        "text": "Quando",
+        "startMs": 22270,
+        "endMs": 22450
+      },
+      {
+        "text": "eu",
+        "startMs": 22450,
+        "endMs": 22590
+      },
+      {
+        "text": "fui",
+        "startMs": 22590,
+        "endMs": 22670
+      },
+      {
+        "text": "embora,",
+        "startMs": 22670,
+        "endMs": 23030
+      }
+    ],
+    [
+      {
+        "text": "os",
+        "startMs": 23330,
+        "endMs": 23450
+      },
+      {
+        "text": "três",
+        "startMs": 23450,
+        "endMs": 23730
+      },
+      {
+        "text": "apontaram",
+        "startMs": 23730,
+        "endMs": 24270
+      }
+    ],
+    [
+      {
+        "text": "juntos",
+        "startMs": 24270,
+        "endMs": 24650
+      },
+      {
+        "text": "pra",
+        "startMs": 24650,
+        "endMs": 24950
+      },
+      {
+        "text": "rua",
+        "startMs": 24950,
+        "endMs": 25110
+      },
+      {
+        "text": "certa.",
+        "startMs": 25110,
+        "endMs": 25470
+      }
+    ],
+    [
+      {
+        "text": "Agora",
+        "startMs": 26830,
+        "endMs": 27150
+      },
+      {
+        "text": "eu",
+        "startMs": 27150,
+        "endMs": 27330
+      },
+      {
+        "text": "tô",
+        "startMs": 27330,
+        "endMs": 27410
+      }
+    ],
+    [
+      {
+        "text": "com",
+        "startMs": 27410,
+        "endMs": 27550
+      },
+      {
+        "text": "medo.",
+        "startMs": 27550,
+        "endMs": 27870
+      }
+    ]
+  ],
+  "dialogue": [
+    [
+      8410,
+      8570,
+      1
+    ],
+    [
+      8570,
+      8690,
+      1
+    ],
+    [
+      8690,
+      8910,
+      1
+    ],
+    [
+      10190,
+      10270,
+      2
+    ],
+    [
+      10270,
+      10370,
+      2
+    ],
+    [
+      10370,
+      10590,
+      2
+    ],
+    [
+      10590,
+      10930,
+      2
+    ],
+    [
+      15150,
+      15310,
+      4
+    ],
+    [
+      15310,
+      15410,
+      4
+    ],
+    [
+      15410,
+      15450,
+      4
+    ],
+    [
+      15450,
+      15610,
+      4
+    ],
+    [
+      15610,
+      15770,
+      4
+    ],
+    [
+      15770,
+      15970,
+      4
+    ],
+    [
+      26830,
+      27150,
+      5
+    ],
+    [
+      27150,
+      27330,
+      5
+    ],
+    [
+      27330,
+      27410,
+      5
+    ],
+    [
+      27410,
+      27550,
+      5
+    ],
+    [
+      27550,
+      27870,
+      5
+    ]
+  ]
+}

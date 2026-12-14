@@ -1,0 +1,515 @@
+{
+  "audio": "Mix final.wav",
+  "anchors": [
+    [
+      0,
+      0
+    ],
+    [
+      87,
+      89
+    ],
+    [
+      172,
+      153
+    ],
+    [
+      217,
+      207
+    ],
+    [
+      279,
+      225
+    ],
+    [
+      313,
+      247
+    ],
+    [
+      363,
+      324
+    ],
+    [
+      386,
+      352
+    ],
+    [
+      477,
+      391
+    ],
+    [
+      486,
+      416
+    ],
+    [
+      511,
+      488
+    ],
+    [
+      533,
+      579
+    ],
+    [
+      556,
+      617
+    ],
+    [
+      584,
+      649
+    ],
+    [
+      623,
+      681
+    ],
+    [
+      667,
+      709
+    ],
+    [
+      727,
+      758
+    ],
+    [
+      773,
+      803
+    ],
+    [
+      780,
+      819
+    ],
+    [
+      853,
+      875
+    ],
+    [
+      900,
+      900
+    ]
+  ],
+  "pages": [
+    [
+      {
+        "text": "A",
+        "startMs": 0,
+        "endMs": 160
+      },
+      {
+        "text": "mesa",
+        "startMs": 160,
+        "endMs": 360
+      },
+      {
+        "text": "seis",
+        "startMs": 360,
+        "endMs": 860
+      }
+    ],
+    [
+      {
+        "text": "pediu",
+        "startMs": 860,
+        "endMs": 1360
+      },
+      {
+        "text": "dois",
+        "startMs": 1360,
+        "endMs": 1760
+      },
+      {
+        "text": "cafés.",
+        "startMs": 1760,
+        "endMs": 2420
+      }
+    ],
+    [
+      {
+        "text": "Lá",
+        "startMs": 2900,
+        "endMs": 3240
+      },
+      {
+        "text": "fui",
+        "startMs": 3240,
+        "endMs": 3480
+      },
+      {
+        "text": "eu,",
+        "startMs": 3480,
+        "endMs": 3740
+      }
+    ],
+    [
+      {
+        "text": "todo",
+        "startMs": 4040,
+        "endMs": 4260
+      },
+      {
+        "text": "confiante.",
+        "startMs": 4260,
+        "endMs": 5140
+      }
+    ],
+    [
+      {
+        "text": "Vi",
+        "startMs": 5720,
+        "endMs": 5940
+      },
+      {
+        "text": "um",
+        "startMs": 5940,
+        "endMs": 6100
+      },
+      {
+        "text": "seis",
+        "startMs": 6100,
+        "endMs": 6460
+      }
+    ],
+    [
+      {
+        "text": "e",
+        "startMs": 6460,
+        "endMs": 6920
+      },
+      {
+        "text": "já",
+        "startMs": 6920,
+        "endMs": 7120
+      },
+      {
+        "text": "ia",
+        "startMs": 7120,
+        "endMs": 7240
+      }
+    ],
+    [
+      {
+        "text": "baixar",
+        "startMs": 7240,
+        "endMs": 7720
+      },
+      {
+        "text": "a",
+        "startMs": 7720,
+        "endMs": 7820
+      },
+      {
+        "text": "bandeja.",
+        "startMs": 7820,
+        "endMs": 8400
+      }
+    ],
+    [
+      {
+        "text": "O",
+        "startMs": 9020,
+        "endMs": 9140
+      },
+      {
+        "text": "cliente",
+        "startMs": 9140,
+        "endMs": 9520
+      },
+      {
+        "text": "falou:",
+        "startMs": 9520,
+        "endMs": 9780
+      }
+    ],
+    [
+      {
+        "text": "Eu",
+        "startMs": 10440,
+        "endMs": 10620
+      },
+      {
+        "text": "nem",
+        "startMs": 10620,
+        "endMs": 10800
+      },
+      {
+        "text": "pedi",
+        "startMs": 10800,
+        "endMs": 11160
+      },
+      {
+        "text": "café.",
+        "startMs": 11160,
+        "endMs": 11600
+      }
+    ],
+    [
+      {
+        "text": "Meu",
+        "startMs": 12220,
+        "endMs": 12460
+      },
+      {
+        "text": "chefe",
+        "startMs": 12460,
+        "endMs": 12800
+      },
+      {
+        "text": "girou",
+        "startMs": 12800,
+        "endMs": 13220
+      }
+    ],
+    [
+      {
+        "text": "a",
+        "startMs": 13220,
+        "endMs": 13320
+      },
+      {
+        "text": "plaquinha",
+        "startMs": 13320,
+        "endMs": 13820
+      },
+      {
+        "text": "caída",
+        "startMs": 13820,
+        "endMs": 14360
+      }
+    ],
+    [
+      {
+        "text": "na",
+        "startMs": 14360,
+        "endMs": 14560
+      },
+      {
+        "text": "mesa.",
+        "startMs": 14560,
+        "endMs": 14980
+      }
+    ],
+    [
+      {
+        "text": "Era",
+        "startMs": 15600,
+        "endMs": 15760
+      },
+      {
+        "text": "um",
+        "startMs": 15760,
+        "endMs": 15900
+      },
+      {
+        "text": "nove.",
+        "startMs": 15900,
+        "endMs": 16360
+      }
+    ],
+    [
+      {
+        "text": "Levei",
+        "startMs": 16960,
+        "endMs": 17340
+      },
+      {
+        "text": "os",
+        "startMs": 17340,
+        "endMs": 17480
+      },
+      {
+        "text": "dois",
+        "startMs": 17480,
+        "endMs": 17780
+      }
+    ],
+    [
+      {
+        "text": "pra",
+        "startMs": 17780,
+        "endMs": 18120
+      },
+      {
+        "text": "mesa",
+        "startMs": 18120,
+        "endMs": 18280
+      },
+      {
+        "text": "certa.",
+        "startMs": 18280,
+        "endMs": 18860
+      }
+    ],
+    [
+      {
+        "text": "Aí",
+        "startMs": 19460,
+        "endMs": 19720
+      },
+      {
+        "text": "o",
+        "startMs": 19720,
+        "endMs": 19880
+      },
+      {
+        "text": "moço",
+        "startMs": 19880,
+        "endMs": 20220
+      }
+    ],
+    [
+      {
+        "text": "da",
+        "startMs": 20220,
+        "endMs": 20420
+      },
+      {
+        "text": "nove",
+        "startMs": 20420,
+        "endMs": 20780
+      }
+    ],
+    [
+      {
+        "text": "levantou",
+        "startMs": 20780,
+        "endMs": 21360
+      },
+      {
+        "text": "a",
+        "startMs": 21360,
+        "endMs": 21460
+      },
+      {
+        "text": "mão:",
+        "startMs": 21460,
+        "endMs": 21660
+      }
+    ],
+    [
+      {
+        "text": "Agora",
+        "startMs": 22220,
+        "endMs": 22560
+      },
+      {
+        "text": "eu",
+        "startMs": 22560,
+        "endMs": 22760
+      },
+      {
+        "text": "quero",
+        "startMs": 22760,
+        "endMs": 22880
+      }
+    ],
+    [
+      {
+        "text": "um",
+        "startMs": 22880,
+        "endMs": 23140
+      },
+      {
+        "text": "também.",
+        "startMs": 23140,
+        "endMs": 23540
+      }
+    ],
+    [
+      {
+        "text": "Perguntei",
+        "startMs": 24220,
+        "endMs": 24760
+      },
+      {
+        "text": "o",
+        "startMs": 24760,
+        "endMs": 24840
+      },
+      {
+        "text": "número.",
+        "startMs": 24840,
+        "endMs": 25160
+      }
+    ],
+    [
+      {
+        "text": "Ele",
+        "startMs": 25760,
+        "endMs": 25900
+      },
+      {
+        "text": "levantou",
+        "startMs": 25900,
+        "endMs": 26480
+      },
+      {
+        "text": "a",
+        "startMs": 26480,
+        "endMs": 26580
+      }
+    ],
+    [
+      {
+        "text": "placa",
+        "startMs": 26580,
+        "endMs": 27000
+      },
+      {
+        "text": "bem",
+        "startMs": 27000,
+        "endMs": 27620
+      },
+      {
+        "text": "devagar.",
+        "startMs": 27620,
+        "endMs": 28320
+      }
+    ]
+  ],
+  "dialogue": [
+    [
+      313,
+      319,
+      0
+    ],
+    [
+      319,
+      324,
+      0
+    ],
+    [
+      324,
+      335,
+      0
+    ],
+    [
+      335,
+      348,
+      0
+    ],
+    [
+      667,
+      677,
+      0
+    ],
+    [
+      677,
+      683,
+      0
+    ],
+    [
+      683,
+      687,
+      0
+    ],
+    [
+      686,
+      695,
+      0
+    ],
+    [
+      694,
+      707,
+      0
+    ]
+  ],
+  "lowTitles": true
+}

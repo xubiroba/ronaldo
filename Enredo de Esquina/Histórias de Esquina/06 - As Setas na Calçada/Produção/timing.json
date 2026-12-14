@@ -1,0 +1,462 @@
+{
+  "pages": [
+    [
+      {
+        "text": "A",
+        "startMs": 180,
+        "endMs": 321
+      },
+      {
+        "text": "última",
+        "startMs": 391,
+        "endMs": 673
+      },
+      {
+        "text": "seta",
+        "startMs": 744,
+        "endMs": 1026
+      }
+    ],
+    [
+      {
+        "text": "apontava",
+        "startMs": 1096,
+        "endMs": 1519
+      },
+      {
+        "text": "direto",
+        "startMs": 1660,
+        "endMs": 1942
+      },
+      {
+        "text": "pra",
+        "startMs": 2012,
+        "endMs": 2083
+      }
+    ],
+    [
+      {
+        "text": "um",
+        "startMs": 2118,
+        "endMs": 2153
+      },
+      {
+        "text": "muro",
+        "startMs": 2224,
+        "endMs": 2435
+      },
+      {
+        "text": "cego.",
+        "startMs": 2506,
+        "endMs": 3140
+      }
+    ],
+    [
+      {
+        "text": "De",
+        "startMs": 3320,
+        "endMs": 3480
+      },
+      {
+        "text": "manhã,",
+        "startMs": 3560,
+        "endMs": 4120
+      },
+      {
+        "text": "uma",
+        "startMs": 4200,
+        "endMs": 4280
+      }
+    ],
+    [
+      {
+        "text": "freguesa",
+        "startMs": 4360,
+        "endMs": 4840
+      },
+      {
+        "text": "viu",
+        "startMs": 4920,
+        "endMs": 5080
+      },
+      {
+        "text": "o",
+        "startMs": 5120,
+        "endMs": 5160
+      }
+    ],
+    [
+      {
+        "text": "caminho",
+        "startMs": 5240,
+        "endMs": 5480
+      },
+      {
+        "text": "de",
+        "startMs": 5560,
+        "endMs": 5640
+      },
+      {
+        "text": "giz",
+        "startMs": 5720,
+        "endMs": 6040
+      }
+    ],
+    [
+      {
+        "text": "começar",
+        "startMs": 6160,
+        "endMs": 6520
+      },
+      {
+        "text": "no",
+        "startMs": 6600,
+        "endMs": 6680
+      },
+      {
+        "text": "banco.",
+        "startMs": 6760,
+        "endMs": 7400
+      }
+    ],
+    [
+      {
+        "text": "Ela",
+        "startMs": 7970,
+        "endMs": 8210
+      },
+      {
+        "text": "seguiu",
+        "startMs": 8290,
+        "endMs": 8490
+      },
+      {
+        "text": "as",
+        "startMs": 8530,
+        "endMs": 8610
+      }
+    ],
+    [
+      {
+        "text": "setas,",
+        "startMs": 8690,
+        "endMs": 9490
+      },
+      {
+        "text": "uma",
+        "startMs": 9570,
+        "endMs": 9810
+      },
+      {
+        "text": "por",
+        "startMs": 9890,
+        "endMs": 10050
+      }
+    ],
+    [
+      {
+        "text": "uma.",
+        "startMs": 10130,
+        "endMs": 10690
+      }
+    ],
+    [
+      {
+        "text": "Quando",
+        "startMs": 11060,
+        "endMs": 11277
+      },
+      {
+        "text": "se",
+        "startMs": 11313,
+        "endMs": 11349
+      },
+      {
+        "text": "abaixou,",
+        "startMs": 11421,
+        "endMs": 12215
+      }
+    ],
+    [
+      {
+        "text": "viu",
+        "startMs": 12360,
+        "endMs": 12504
+      },
+      {
+        "text": "o",
+        "startMs": 12540,
+        "endMs": 12576
+      },
+      {
+        "text": "que",
+        "startMs": 12648,
+        "endMs": 12684
+      }
+    ],
+    [
+      {
+        "text": "uma",
+        "startMs": 12720,
+        "endMs": 12865
+      },
+      {
+        "text": "criança",
+        "startMs": 12973,
+        "endMs": 13370
+      },
+      {
+        "text": "veria.",
+        "startMs": 13479,
+        "endMs": 14020
+      }
+    ],
+    [
+      {
+        "text": "No",
+        "startMs": 14200,
+        "endMs": 14440
+      },
+      {
+        "text": "vão",
+        "startMs": 14480,
+        "endMs": 14680
+      },
+      {
+        "text": "entre",
+        "startMs": 14800,
+        "endMs": 14920
+      }
+    ],
+    [
+      {
+        "text": "o",
+        "startMs": 14960,
+        "endMs": 15000
+      },
+      {
+        "text": "banco",
+        "startMs": 15080,
+        "endMs": 15400
+      },
+      {
+        "text": "e",
+        "startMs": 15440,
+        "endMs": 15480
+      }
+    ],
+    [
+      {
+        "text": "o",
+        "startMs": 15533,
+        "endMs": 15587
+      },
+      {
+        "text": "muro,",
+        "startMs": 15640,
+        "endMs": 16120
+      },
+      {
+        "text": "tinha",
+        "startMs": 16200,
+        "endMs": 16360
+      }
+    ],
+    [
+      {
+        "text": "um",
+        "startMs": 16440,
+        "endMs": 16520
+      },
+      {
+        "text": "bilhete",
+        "startMs": 16600,
+        "endMs": 16920
+      },
+      {
+        "text": "dobrado.",
+        "startMs": 17000,
+        "endMs": 17800
+      }
+    ],
+    [
+      {
+        "text": "Dentro,",
+        "startMs": 18160,
+        "endMs": 18790
+      },
+      {
+        "text": "o",
+        "startMs": 18829,
+        "endMs": 18869
+      },
+      {
+        "text": "desenho",
+        "startMs": 18947,
+        "endMs": 19262
+      }
+    ],
+    [
+      {
+        "text": "do",
+        "startMs": 19341,
+        "endMs": 19380
+      },
+      {
+        "text": "cachorro",
+        "startMs": 19420,
+        "endMs": 19813
+      },
+      {
+        "text": "da",
+        "startMs": 19853,
+        "endMs": 19892
+      }
+    ],
+    [
+      {
+        "text": "padaria.",
+        "startMs": 19971,
+        "endMs": 20522
+      }
+    ],
+    [
+      {
+        "text": "Obrigado",
+        "startMs": 20915,
+        "endMs": 21388
+      },
+      {
+        "text": "por",
+        "startMs": 21467,
+        "endMs": 21545
+      },
+      {
+        "text": "cuidar",
+        "startMs": 21585,
+        "endMs": 21860
+      }
+    ],
+    [
+      {
+        "text": "dele.",
+        "startMs": 21939,
+        "endMs": 22490
+      }
+    ],
+    [
+      {
+        "text": "A",
+        "startMs": 22600,
+        "endMs": 22680
+      },
+      {
+        "text": "criança",
+        "startMs": 22760,
+        "endMs": 23160
+      },
+      {
+        "text": "tinha",
+        "startMs": 23240,
+        "endMs": 23480
+      }
+    ],
+    [
+      {
+        "text": "feito",
+        "startMs": 23600,
+        "endMs": 23720
+      },
+      {
+        "text": "uma",
+        "startMs": 23800,
+        "endMs": 23880
+      },
+      {
+        "text": "caça",
+        "startMs": 24040,
+        "endMs": 24280
+      }
+    ],
+    [
+      {
+        "text": "ao",
+        "startMs": 24320,
+        "endMs": 24360
+      },
+      {
+        "text": "bilhete",
+        "startMs": 24440,
+        "endMs": 24920
+      },
+      {
+        "text": "pra",
+        "startMs": 25000,
+        "endMs": 25080
+      }
+    ],
+    [
+      {
+        "text": "dona",
+        "startMs": 25160,
+        "endMs": 25400
+      },
+      {
+        "text": "da",
+        "startMs": 25440,
+        "endMs": 25480
+      },
+      {
+        "text": "padaria.",
+        "startMs": 25560,
+        "endMs": 26440
+      }
+    ],
+    [
+      {
+        "text": "A",
+        "startMs": 26650,
+        "endMs": 26721
+      },
+      {
+        "text": "freguesa",
+        "startMs": 26792,
+        "endMs": 27195
+      },
+      {
+        "text": "entregou.",
+        "startMs": 27243,
+        "endMs": 27717
+      }
+    ],
+    [
+      {
+        "text": "A",
+        "startMs": 28072,
+        "endMs": 28143
+      },
+      {
+        "text": "dona",
+        "startMs": 28214,
+        "endMs": 28570
+      },
+      {
+        "text": "olhou",
+        "startMs": 28712,
+        "endMs": 28926
+      }
+    ],
+    [
+      {
+        "text": "pro",
+        "startMs": 28997,
+        "endMs": 29068
+      },
+      {
+        "text": "cachorro.",
+        "startMs": 29139,
+        "endMs": 29850
+      }
+    ]
+  ]
+}

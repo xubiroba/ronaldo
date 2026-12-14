@@ -1,0 +1,79 @@
+{
+  "pages": [
+    [
+      {
+        "text": "Tá",
+        "startMs": 18650,
+        "endMs": 18810
+      },
+      {
+        "text": "ocupado.",
+        "startMs": 18970,
+        "endMs": 19450
+      }
+    ],
+    [
+      {
+        "text": "Por",
+        "startMs": 20720,
+        "endMs": 20960
+      },
+      {
+        "text": "quem?",
+        "startMs": 21040,
+        "endMs": 21360
+      }
+    ],
+    [
+      {
+        "text": "Pelo",
+        "startMs": 22720,
+        "endMs": 22960
+      },
+      {
+        "text": "meu",
+        "startMs": 23120,
+        "endMs": 23280
+      },
+      {
+        "text": "chinelo.",
+        "startMs": 23360,
+        "endMs": 24000
+      }
+    ],
+    [
+      {
+        "text": "Vai",
+        "startMs": 28910,
+        "endMs": 29070
+      },
+      {
+        "text": "demorar?",
+        "startMs": 29150,
+        "endMs": 29630
+      }
+    ]
+  ],
+  "dialogue": [
+    [
+      18650,
+      19450,
+      1
+    ],
+    [
+      20720,
+      21360,
+      2
+    ],
+    [
+      22720,
+      24000,
+      1
+    ],
+    [
+      28910,
+      29630,
+      2
+    ]
+  ]
+}

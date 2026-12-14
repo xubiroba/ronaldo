@@ -1,0 +1,68 @@
+filters:
+  and:
+    - file.inFolder("Obsidian/Enredo de Esquina/Episódios")
+    - file.ext == "md"
+properties:
+  file.name:
+    displayName: Episódio
+  note.titulo_youtube:
+    displayName: Título no YouTube
+  note.producao:
+    displayName: Produção
+  note.publicacao:
+    displayName: Publicação
+  note.data_publicacao:
+    displayName: Data da publicação
+  note.url_youtube:
+    displayName: Link do YouTube
+views:
+  - type: table
+    name: Prontos para postar
+    groupBy:
+      property: note.serie
+      direction: ASC
+    filters:
+      and:
+        - producao == "Pronto"
+        - situacao_youtube == "Pronto para postar"
+    order:
+      - file.name
+      - titulo_youtube
+      - situacao_youtube
+  - type: table
+    name: Publicados
+    groupBy:
+      property: note.serie
+      direction: ASC
+    filters: situacao_youtube == "Publicado"
+    order:
+      - file.name
+      - data_publicacao
+      - url_youtube
+  - type: table
+    name: Em produção
+    groupBy:
+      property: note.serie
+      direction: ASC
+    filters: producao != "Pronto"
+    order:
+      - file.name
+      - producao
+  - type: table
+    name: Todos os episódios
+    groupBy:
+      property: note.serie
+      direction: ASC
+    order:
+      - file.name
+      - producao
+      - situacao_youtube
+      - data_publicacao
+      - url_youtube
+  - type: table
+    name: Visibilidade a confirmar
+    filters: situacao_youtube == "Visibilidade a confirmar"
+    order:
+      - file.name
+      - data_publicacao
+      - url_youtube

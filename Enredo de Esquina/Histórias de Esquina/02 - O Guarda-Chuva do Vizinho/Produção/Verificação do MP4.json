@@ -1,0 +1,62 @@
+{
+  "duracao": 30,
+  "quadros_decodificados": 900,
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30,
+  "video": "h264",
+  "audio": "aac",
+  "duracao_audio": 30.0,
+  "auditoria_audio": "Decodificação completa e transcrição local da faixa entregue",
+  "pico_mp4_e_mix_dBFS": [
+    -2.5,
+    -2.4
+  ],
+  "transcricao_mp4": [
+    {
+      "inicio": 0.0,
+      "fim": 4.16,
+      "fala": "Saí da padaria na chuva e peguei um guarda-chuva preto no balcão."
+    },
+    {
+      "inicio": 4.16,
+      "fim": 6.26,
+      "fala": "Só na esquina eu abri."
+    },
+    {
+      "inicio": 6.26,
+      "fim": 9.84,
+      "fala": "Por dentro era cheio de dinossauros!"
+    },
+    {
+      "inicio": 9.84,
+      "fim": 12.44,
+      "fala": "Voltei correndo."
+    },
+    {
+      "inicio": 12.44,
+      "fim": 15.74,
+      "fala": "De baixo do todo um menino segurava o meu."
+    },
+    {
+      "inicio": 15.74,
+      "fim": 17.76,
+      "fala": "A gente trocou."
+    },
+    {
+      "inicio": 17.76,
+      "fim": 20.54,
+      "fala": "Aí ele abriu o dele e perguntou."
+    },
+    {
+      "inicio": 20.54,
+      "fim": 23.76,
+      "fala": "Quer trocar de novo? O dinossauro é maior."
+    },
+    {
+      "inicio": 23.76,
+      "fim": 27.26,
+      "fala": "Quero, mas só até a outra esquina."
+    }
+  ]
+}

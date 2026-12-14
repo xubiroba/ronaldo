@@ -1,0 +1,121 @@
+[
+  {
+    "start": 0.66,
+    "end": 7.42,
+    "text": "Na padaria da esquina o calor estava parado, até o padeiro ligar o ventilador.",
+    "words": [
+      {
+        "start": 0.66,
+        "end": 1.18,
+        "word": "Na"
+      },
+      {
+        "start": 1.18,
+        "end": 1.58,
+        "word": "padaria"
+      },
+      {
+        "start": 1.58,
+        "end": 1.74,
+        "word": "da"
+      },
+      {
+        "start": 1.74,
+        "end": 2.26,
+        "word": "esquina"
+      },
+      {
+        "start": 2.26,
+        "end": 2.58,
+        "word": "o"
+      },
+      {
+        "start": 2.58,
+        "end": 2.88,
+        "word": "calor"
+      },
+      {
+        "start": 2.88,
+        "end": 3.08,
+        "word": "estava"
+      },
+      {
+        "start": 3.08,
+        "end": 3.82,
+        "word": "parado,"
+      },
+      {
+        "start": 3.82,
+        "end": 5.92,
+        "word": "até"
+      },
+      {
+        "start": 5.92,
+        "end": 6.1,
+        "word": "o"
+      },
+      {
+        "start": 6.1,
+        "end": 6.56,
+        "word": "padeiro"
+      },
+      {
+        "start": 6.56,
+        "end": 6.86,
+        "word": "ligar"
+      },
+      {
+        "start": 6.86,
+        "end": 6.94,
+        "word": "o"
+      },
+      {
+        "start": 6.94,
+        "end": 7.42,
+        "word": "ventilador."
+      }
+    ]
+  },
+  {
+    "start": 21.95,
+    "end": 27.82,
+    "text": "Essa fila anda para frente, ainda não.",
+    "words": [
+      {
+        "start": 21.95,
+        "end": 22.31,
+        "word": "Essa"
+      },
+      {
+        "start": 22.31,
+        "end": 22.75,
+        "word": "fila"
+      },
+      {
+        "start": 22.75,
+        "end": 23.09,
+        "word": "anda"
+      },
+      {
+        "start": 23.09,
+        "end": 24.11,
+        "word": "para"
+      },
+      {
+        "start": 26.32,
+        "end": 26.78,
+        "word": "frente,"
+      },
+      {
+        "start": 27.2,
+        "end": 27.54,
+        "word": "ainda"
+      },
+      {
+        "start": 27.54,
+        "end": 27.82,
+        "word": "não."
+      }
+    ]
+  }
+]

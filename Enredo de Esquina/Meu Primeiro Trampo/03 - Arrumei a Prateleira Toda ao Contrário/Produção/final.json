@@ -1,0 +1,540 @@
+{
+  "audio": "Mix final.wav",
+  "anchors": [
+    [
+      0,
+      0
+    ],
+    [
+      50,
+      54
+    ],
+    [
+      112,
+      113
+    ],
+    [
+      135,
+      146
+    ],
+    [
+      163,
+      168
+    ],
+    [
+      179,
+      193
+    ],
+    [
+      194,
+      213
+    ],
+    [
+      252,
+      238
+    ],
+    [
+      294,
+      282
+    ],
+    [
+      329,
+      326
+    ],
+    [
+      422,
+      368
+    ],
+    [
+      456,
+      409
+    ],
+    [
+      526,
+      463
+    ],
+    [
+      572,
+      507
+    ],
+    [
+      603,
+      605
+    ],
+    [
+      678,
+      704
+    ],
+    [
+      700,
+      741
+    ],
+    [
+      728,
+      773
+    ],
+    [
+      795,
+      824
+    ],
+    [
+      835,
+      850
+    ],
+    [
+      899,
+      899
+    ],
+    [
+      900,
+      900
+    ]
+  ],
+  "pages": [
+    [
+      {
+        "text": "No",
+        "startMs": 0,
+        "endMs": 220
+      },
+      {
+        "text": "meu",
+        "startMs": 220,
+        "endMs": 340
+      },
+      {
+        "text": "primeiro",
+        "startMs": 340,
+        "endMs": 720
+      },
+      {
+        "text": "trampo,",
+        "startMs": 720,
+        "endMs": 1360
+      }
+    ],
+    [
+      {
+        "text": "eu",
+        "startMs": 1600,
+        "endMs": 1660
+      },
+      {
+        "text": "enchi",
+        "startMs": 1660,
+        "endMs": 2140
+      },
+      {
+        "text": "a",
+        "startMs": 2140,
+        "endMs": 2340
+      },
+      {
+        "text": "prateleira",
+        "startMs": 2340,
+        "endMs": 2740
+      }
+    ],
+    [
+      {
+        "text": "de",
+        "startMs": 2740,
+        "endMs": 2860
+      },
+      {
+        "text": "biscoito",
+        "startMs": 2860,
+        "endMs": 3520
+      }
+    ],
+    [
+      {
+        "text": "e",
+        "startMs": 3520,
+        "endMs": 3740
+      },
+      {
+        "text": "até",
+        "startMs": 3740,
+        "endMs": 4020
+      },
+      {
+        "text": "tirei",
+        "startMs": 4020,
+        "endMs": 4420
+      },
+      {
+        "text": "foto.",
+        "startMs": 4420,
+        "endMs": 4740
+      }
+    ],
+    [
+      {
+        "text": "Meu",
+        "startMs": 5440,
+        "endMs": 5660
+      },
+      {
+        "text": "chefe",
+        "startMs": 5660,
+        "endMs": 5960
+      },
+      {
+        "text": "puxou",
+        "startMs": 5960,
+        "endMs": 6280
+      }
+    ],
+    [
+      {
+        "text": "um",
+        "startMs": 6280,
+        "endMs": 6420
+      },
+      {
+        "text": "pacote",
+        "startMs": 6420,
+        "endMs": 6880
+      }
+    ],
+    [
+      {
+        "text": "lá",
+        "startMs": 6880,
+        "endMs": 7220
+      },
+      {
+        "text": "do",
+        "startMs": 7220,
+        "endMs": 7400
+      },
+      {
+        "text": "fundo.",
+        "startMs": 7400,
+        "endMs": 7760
+      }
+    ],
+    [
+      {
+        "text": "Vencia",
+        "startMs": 8420,
+        "endMs": 8820
+      },
+      {
+        "text": "quinta.",
+        "startMs": 8820,
+        "endMs": 9240
+      }
+    ],
+    [
+      {
+        "text": "O",
+        "startMs": 9800,
+        "endMs": 9920
+      },
+      {
+        "text": "da",
+        "startMs": 9920,
+        "endMs": 10020
+      },
+      {
+        "text": "frente",
+        "startMs": 10020,
+        "endMs": 10380
+      }
+    ],
+    [
+      {
+        "text": "vencia",
+        "startMs": 10380,
+        "endMs": 10980
+      },
+      {
+        "text": "sábado.",
+        "startMs": 10980,
+        "endMs": 11480
+      }
+    ],
+    [
+      {
+        "text": "Os",
+        "startMs": 12040,
+        "endMs": 12220
+      },
+      {
+        "text": "dois",
+        "startMs": 12220,
+        "endMs": 12420
+      },
+      {
+        "text": "ainda",
+        "startMs": 12420,
+        "endMs": 12640
+      }
+    ],
+    [
+      {
+        "text": "estavam",
+        "startMs": 12640,
+        "endMs": 13020
+      },
+      {
+        "text": "no",
+        "startMs": 13020,
+        "endMs": 13160
+      },
+      {
+        "text": "prazo.",
+        "startMs": 13160,
+        "endMs": 13620
+      }
+    ],
+    [
+      {
+        "text": "Ele",
+        "startMs": 14080,
+        "endMs": 14260
+      },
+      {
+        "text": "falou:",
+        "startMs": 14260,
+        "endMs": 14540
+      }
+    ],
+    [
+      {
+        "text": "“O",
+        "startMs": 15200,
+        "endMs": 15340
+      },
+      {
+        "text": "que",
+        "startMs": 15340,
+        "endMs": 15460
+      },
+      {
+        "text": "vence",
+        "startMs": 15460,
+        "endMs": 15740
+      },
+      {
+        "text": "primeiro",
+        "startMs": 15740,
+        "endMs": 16300
+      }
+    ],
+    [
+      {
+        "text": "fica",
+        "startMs": 16300,
+        "endMs": 16600
+      },
+      {
+        "text": "na",
+        "startMs": 16600,
+        "endMs": 16780
+      },
+      {
+        "text": "frente,",
+        "startMs": 16780,
+        "endMs": 17200
+      }
+    ],
+    [
+      {
+        "text": "pra",
+        "startMs": 17520,
+        "endMs": 17700
+      },
+      {
+        "text": "sair",
+        "startMs": 17700,
+        "endMs": 17980
+      },
+      {
+        "text": "primeiro.”",
+        "startMs": 17980,
+        "endMs": 18420
+      }
+    ],
+    [
+      {
+        "text": "Aí",
+        "startMs": 19080,
+        "endMs": 19300
+      },
+      {
+        "text": "eu",
+        "startMs": 19300,
+        "endMs": 19420
+      },
+      {
+        "text": "tirei",
+        "startMs": 19420,
+        "endMs": 19760
+      },
+      {
+        "text": "tudo",
+        "startMs": 19760,
+        "endMs": 20100
+      }
+    ],
+    [
+      {
+        "text": "e",
+        "startMs": 20100,
+        "endMs": 20380
+      },
+      {
+        "text": "botei",
+        "startMs": 20380,
+        "endMs": 20680
+      },
+      {
+        "text": "de",
+        "startMs": 20680,
+        "endMs": 20760
+      },
+      {
+        "text": "volta",
+        "startMs": 20760,
+        "endMs": 21080
+      }
+    ],
+    [
+      {
+        "text": "na",
+        "startMs": 21080,
+        "endMs": 21300
+      },
+      {
+        "text": "ordem",
+        "startMs": 21300,
+        "endMs": 21560
+      },
+      {
+        "text": "certa.",
+        "startMs": 21560,
+        "endMs": 21960
+      }
+    ],
+    [
+      {
+        "text": "Tirei",
+        "startMs": 22600,
+        "endMs": 22980
+      },
+      {
+        "text": "outra",
+        "startMs": 22980,
+        "endMs": 23220
+      },
+      {
+        "text": "foto.",
+        "startMs": 23220,
+        "endMs": 23680
+      }
+    ],
+    [
+      {
+        "text": "Na",
+        "startMs": 24260,
+        "endMs": 24400
+      },
+      {
+        "text": "segunda,",
+        "startMs": 24400,
+        "endMs": 24800
+      }
+    ],
+    [
+      {
+        "text": "até",
+        "startMs": 25260,
+        "endMs": 25540
+      },
+      {
+        "text": "os",
+        "startMs": 25540,
+        "endMs": 25780
+      },
+      {
+        "text": "biscoitos",
+        "startMs": 25780,
+        "endMs": 26500
+      }
+    ],
+    [
+      {
+        "text": "pareciam",
+        "startMs": 26500,
+        "endMs": 27140
+      },
+      {
+        "text": "mais",
+        "startMs": 27140,
+        "endMs": 27360
+      },
+      {
+        "text": "felizes",
+        "startMs": 27360,
+        "endMs": 27820
+      }
+    ],
+    [
+      {
+        "text": "que",
+        "startMs": 27820,
+        "endMs": 28080
+      },
+      {
+        "text": "eu.",
+        "startMs": 28080,
+        "endMs": 28300
+      }
+    ]
+  ],
+  "bossSpeech": [
+    [
+      456,
+      461
+    ],
+    [
+      460,
+      464
+    ],
+    [
+      464,
+      473
+    ],
+    [
+      472,
+      489
+    ],
+    [
+      489,
+      499
+    ],
+    [
+      498,
+      504
+    ],
+    [
+      503,
+      516
+    ],
+    [
+      526,
+      531
+    ],
+    [
+      531,
+      540
+    ],
+    [
+      539,
+      553
+    ]
+  ]
+}

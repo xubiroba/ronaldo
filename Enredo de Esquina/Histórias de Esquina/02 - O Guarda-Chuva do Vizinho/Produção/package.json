@@ -1,0 +1,29 @@
+{
+  "name": "historias-de-esquina-guarda-chuva",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Blocky-avatar story shorts rendered entirely in code (Three.js + Remotion).",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "studio": "remotion studio index.tsx",
+    "final": "remotion render index.tsx GuardaChuva \"Intermediário.mp4\" --gl=angle --concurrency=1 --crf=17 --audio-bitrate=192k --timeout=180000 && python muxar.py \"Intermediário.mp4\"",
+    "capa": "remotion still index.tsx CapaReferencia \"Referência de capa.png\" --gl=angle --timeout=180000"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.545",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.545",
+    "three": "0.187.0",
+    "tsx": "^4.23.15",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/three": "0.187.0",
+    "typescript": "5.9.3"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true
+  }
+}

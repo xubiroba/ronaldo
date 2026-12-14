@@ -1,0 +1,20 @@
+{
+  "name": "meu-primeiro-trampo-hoje-eu-sou-o-rodrigo",
+  "private": true,
+  "scripts": {
+    "check": "tsc --noEmit",
+    "render": "remotion render index.tsx HojeEuSouRodrigo Render.mp4 --gl=angle --concurrency=1 --crf=17 --timeout=180000"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.545",
+    "remotion": "4.0.545",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/react": "19.3.0",
+    "@types/three": "0.187.0"
+  }
+}

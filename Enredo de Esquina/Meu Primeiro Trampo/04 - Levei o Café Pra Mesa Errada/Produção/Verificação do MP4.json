@@ -1,0 +1,12 @@
+{
+  "arquivo": "../04 - Levei o Café Pra Mesa Errada.mp4",
+  "duracao_s": 30.0,
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30,
+  "quadros_decodificados": 900,
+  "ultimo_quadro": 899,
+  "audio": "AAC estéreo 48 kHz",
+  "sha256_locucao_original": "b180092fa7a9a18807fc56c0c723152d59a60bac6ed601fa2cd13a2981d2f44b",
+  "sonoridade": "Summary:\n\n  Integrated loudness:\n    I:         -16.0 LUFS\n    Threshold: -26.9 LUFS\n\n  Loudness range:\n    LRA:         4.4 LU\n    Threshold: -36.8 LUFS\n    LRA low:   -19.1 LUFS\n    LRA high:  -14.7 LUFS\n\n  True peak:\n    Peak:       -2.1 dBFS\n[out#0/null @ 000002a1125aef00] video:0KiB audio:5625KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:30.00 bitrate=N/A speed= 287x elapsed=0:00:00.10"
+}

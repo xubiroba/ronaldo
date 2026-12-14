@@ -1,0 +1,406 @@
+{
+  "pages": [
+    [
+      {
+        "text": "Saí",
+        "startMs": 180,
+        "endMs": 540
+      },
+      {
+        "text": "da",
+        "startMs": 540,
+        "endMs": 600
+      },
+      {
+        "text": "padaria",
+        "startMs": 600,
+        "endMs": 1000
+      }
+    ],
+    [
+      {
+        "text": "na",
+        "startMs": 1000,
+        "endMs": 1140
+      },
+      {
+        "text": "chuva",
+        "startMs": 1140,
+        "endMs": 1700
+      },
+      {
+        "text": "e",
+        "startMs": 1700,
+        "endMs": 1840
+      },
+      {
+        "text": "peguei",
+        "startMs": 1840,
+        "endMs": 2140
+      }
+    ],
+    [
+      {
+        "text": "um",
+        "startMs": 2140,
+        "endMs": 2220
+      },
+      {
+        "text": "guarda-chuva",
+        "startMs": 2220,
+        "endMs": 2780
+      },
+      {
+        "text": "preto",
+        "startMs": 2780,
+        "endMs": 3200
+      }
+    ],
+    [
+      {
+        "text": "no",
+        "startMs": 3200,
+        "endMs": 3280
+      },
+      {
+        "text": "balcão.",
+        "startMs": 3280,
+        "endMs": 3720
+      }
+    ],
+    [
+      {
+        "text": "Só",
+        "startMs": 4560,
+        "endMs": 4800
+      },
+      {
+        "text": "na",
+        "startMs": 4800,
+        "endMs": 4920
+      },
+      {
+        "text": "esquina",
+        "startMs": 4920,
+        "endMs": 5360
+      }
+    ],
+    [
+      {
+        "text": "eu",
+        "startMs": 5360,
+        "endMs": 5440
+      },
+      {
+        "text": "abri.",
+        "startMs": 5440,
+        "endMs": 5740
+      }
+    ],
+    [
+      {
+        "text": "Por",
+        "startMs": 6720,
+        "endMs": 6880
+      },
+      {
+        "text": "dentro,",
+        "startMs": 6880,
+        "endMs": 7280
+      }
+    ],
+    [
+      {
+        "text": "era",
+        "startMs": 7480,
+        "endMs": 7680
+      },
+      {
+        "text": "cheio",
+        "startMs": 7680,
+        "endMs": 8200
+      },
+      {
+        "text": "de",
+        "startMs": 8200,
+        "endMs": 8320
+      },
+      {
+        "text": "dinossauros!",
+        "startMs": 8320,
+        "endMs": 9220
+      }
+    ],
+    [
+      {
+        "text": "Voltei",
+        "startMs": 10710,
+        "endMs": 11030
+      },
+      {
+        "text": "correndo.",
+        "startMs": 11030,
+        "endMs": 11490
+      }
+    ],
+    [
+      {
+        "text": "Debaixo",
+        "startMs": 12860,
+        "endMs": 13160
+      },
+      {
+        "text": "do",
+        "startMs": 13160,
+        "endMs": 13320
+      },
+      {
+        "text": "toldo,",
+        "startMs": 13320,
+        "endMs": 13620
+      }
+    ],
+    [
+      {
+        "text": "um",
+        "startMs": 13900,
+        "endMs": 14020
+      },
+      {
+        "text": "menino",
+        "startMs": 14020,
+        "endMs": 14380
+      },
+      {
+        "text": "segurava",
+        "startMs": 14380,
+        "endMs": 14820
+      }
+    ],
+    [
+      {
+        "text": "o",
+        "startMs": 14820,
+        "endMs": 14940
+      },
+      {
+        "text": "meu.",
+        "startMs": 14940,
+        "endMs": 15060
+      }
+    ],
+    [
+      {
+        "text": "A",
+        "startMs": 16270,
+        "endMs": 16390
+      },
+      {
+        "text": "gente",
+        "startMs": 16390,
+        "endMs": 16530
+      },
+      {
+        "text": "trocou.",
+        "startMs": 16530,
+        "endMs": 16970
+      }
+    ],
+    [
+      {
+        "text": "Aí",
+        "startMs": 18250,
+        "endMs": 18490
+      },
+      {
+        "text": "ele",
+        "startMs": 18490,
+        "endMs": 18650
+      },
+      {
+        "text": "abriu",
+        "startMs": 18650,
+        "endMs": 19010
+      }
+    ],
+    [
+      {
+        "text": "o dele",
+        "startMs": 19010,
+        "endMs": 19250
+      },
+      {
+        "text": "e",
+        "startMs": 19250,
+        "endMs": 19410
+      },
+      {
+        "text": "perguntou:",
+        "startMs": 19410,
+        "endMs": 19930
+      }
+    ],
+    [
+      {
+        "text": "Quer",
+        "startMs": 20870,
+        "endMs": 20970
+      },
+      {
+        "text": "trocar",
+        "startMs": 20970,
+        "endMs": 21290
+      },
+      {
+        "text": "de",
+        "startMs": 21290,
+        "endMs": 21410
+      },
+      {
+        "text": "novo?",
+        "startMs": 21410,
+        "endMs": 21650
+      }
+    ],
+    [
+      {
+        "text": "O",
+        "startMs": 22070,
+        "endMs": 22130
+      },
+      {
+        "text": "de dinossauro",
+        "startMs": 22130,
+        "endMs": 22790
+      },
+      {
+        "text": "é",
+        "startMs": 22790,
+        "endMs": 22830
+      },
+      {
+        "text": "maior.",
+        "startMs": 22830,
+        "endMs": 23070
+      }
+    ],
+    [
+      {
+        "text": "Quero.",
+        "startMs": 24830,
+        "endMs": 25170
+      }
+    ],
+    [
+      {
+        "text": "Mas",
+        "startMs": 25470,
+        "endMs": 25690
+      },
+      {
+        "text": "só",
+        "startMs": 25690,
+        "endMs": 26010
+      },
+      {
+        "text": "até",
+        "startMs": 26010,
+        "endMs": 26210
+      }
+    ],
+    [
+      {
+        "text": "a",
+        "startMs": 26210,
+        "endMs": 26310
+      },
+      {
+        "text": "outra",
+        "startMs": 26310,
+        "endMs": 26470
+      },
+      {
+        "text": "esquina.",
+        "startMs": 26470,
+        "endMs": 26890
+      }
+    ]
+  ],
+  "dialogue": [
+    [
+      20870,
+      20970,
+      2
+    ],
+    [
+      20970,
+      21290,
+      2
+    ],
+    [
+      21290,
+      21410,
+      2
+    ],
+    [
+      21410,
+      21650,
+      2
+    ],
+    [
+      22070,
+      22130,
+      2
+    ],
+    [
+      22130,
+      22790,
+      2
+    ],
+    [
+      22790,
+      22830,
+      2
+    ],
+    [
+      22830,
+      23070,
+      2
+    ],
+    [
+      24830,
+      25170,
+      1
+    ],
+    [
+      25470,
+      25690,
+      1
+    ],
+    [
+      25690,
+      26010,
+      1
+    ],
+    [
+      26010,
+      26210,
+      1
+    ],
+    [
+      26210,
+      26310,
+      1
+    ],
+    [
+      26310,
+      26470,
+      1
+    ],
+    [
+      26470,
+      26890,
+      1
+    ]
+  ]
+}
